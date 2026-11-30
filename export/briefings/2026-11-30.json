@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "headline": "CoreWeave launches $4.3B Meta-backed GPU loan as its unsecured bonds trade at distress levels",
+      "segment": "financing",
+      "source": "Stocktwits (citing Bloomberg)",
+      "summary": "Morgan Stanley and MUFG launched a six-year $4.3B loan at 3.25 points over the benchmark, offered at 98.5 to 99, secured by Nvidia GPUs under the Meta contract in a separate borrower and expected to rate investment grade; books were reported covered. CoreWeave's $1.25B 2032 bonds are below 75 cents (about 16.7% yield) and its five-year CDS hit new highs last week.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-reportedly-launches-4-3-b-loan-sale-to-finance-nvidia-gp-us/cNR4kvbR985"
+    },
+    {
+      "headline": "Nvidia reportedly requires neocloud customer rosters before allocating GPUs, with a right to reclaim",
+      "segment": "neocloud",
+      "source": "explainx.ai (relaying The Information)",
+      "summary": "The Information reported on 29 November that neoclouds must name end customers and per-tenant capacity before Blackwell-class allocations, and that Nvidia can reassign GPUs if a data center build slips. Nvidia has not confirmed the policy publicly; single source (relayed by secondary outlets).",
+      "url": "https://explainx.ai/blog/nvidia-neocloud-customer-lists-gpu-allocation-november-2026"
+    },
+    {
+      "headline": "US remote-access chip rule freezes Asian GPU loans",
+      "segment": "financing",
+      "source": "24/7 Wall St. via Yahoo Finance (citing Bloomberg)",
+      "summary": "After the BIS rule took effect 19 November, lenders froze Aolani Cloud's $480M GPU loan for a ByteDance-serving Malaysian site, some lenders delayed Bridge Data Centers' upsized $6.6B loan, and a fund exited a $300M GMI Cloud loan; existing sites have until about 17 February 2027 to get licenses. Nvidia's roughly $32B of neocloud agreements depend on partners getting financed.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/u-chip-rule-now-hitting-132829525.html"
+    },
+    {
+      "headline": "Behind-the-meter gas for US data centers: 115 GW announced, 4.9 GW running",
+      "segment": "energy",
+      "source": "MIT Technology Review",
+      "summary": "Cleanview counts more than 100 announced off-grid gas plants for US data centers totaling over 115 GW, but only 4.9 GW operating and 15.8 GW under construction; very few will use combined cycle, as equipment shortages push developers to less efficient simple-cycle units. BNEF counts 181 GW of on-site gas projects announced worldwide.",
+      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
+    },
+    {
+      "headline": "JERA confirms talks with Anthropic, Meta, Amazon, Microsoft and Google on data centers at Tokyo LNG plants",
+      "segment": "energy",
+      "source": "TFTC (citing Nikkei Asia)",
+      "summary": "JERA's CEO told Nikkei it is in talks to site behind-the-meter AI data centers on its LNG-fired plant grounds, following its 400 MW, roughly $15B Chiba MoU with Dell and RHAELM (first power around 2028, Apollo lined up but not closed). No binding deal with any of the five has been announced.",
+      "url": "https://www.tftc.io/jera-ai-data-centers-japan-gas-plants-anthropic-meta"
+    },
+    {
+      "headline": "Anthropic reportedly nears anchor-tenant LOI at GS Group's 2.4 GW Donghae campus in Korea",
+      "segment": "developer",
+      "source": "Chip Dispatch (citing Hankyung)",
+      "summary": "GS Group broke ground on 28 November on a planned 2.4 GW AI campus in Donghae, and Anthropic is reported to be negotiating a non-binding letter of intent for exclusive occupancy talks, possibly with an equity stake. No lease terms or capacity allocation disclosed; single source (Hankyung, relayed by Chip Dispatch).",
+      "url": "https://chipdispatch.com/articles/anthropic-nears-anchor-deal-at-gs-s-2-4-gw-donghae-ai-data-center"
+    },
+    {
+      "headline": "SpaceX connecting Colossus 2 to TVA at 500 kV for nearly 1 GW more",
+      "segment": "energy",
+      "source": "Tesla North",
+      "summary": "Musk said on 29 November the 500 kV TVA hookup is underway and would add nearly a gigawatt, against about 430 MW of compute draw disclosed in June; no completion date. Mississippi regulators upheld the permit for the 41-turbine Southaven gas plant earlier this month, showing SpaceX moving from on-site bridge power toward the grid.",
+      "url": "https://teslanorth.com/2026/11/29/spacex-colossus-2-tva-power-connection/"
+    },
+    {
+      "headline": "Argentina country risk near 900 bp after a weak November on 2027 debt doubts",
+      "segment": "financing",
+      "source": "Punto Biz",
+      "summary": "Argentine dollar bonds rose 1.4% to 2% on 30 November, putting JP Morgan's spread near 900 bp, but had lost 1.6% to 5.7% in November on doubts about 2027 debt payments and pressure on the currency market. No new Súper RIGI vote or data center contract was reported this week.",
+      "url": "http://puntobiz.com.ar/economia/suben-los-bonos-y-el-riesgo-pais-se-toma-un-respiro-2026113011240"
+    }
+  ],
+  "kona": "The financing lesson got sharper: CoreWeave can still raise $4.3B at about SOFR+325 with an expected investment-grade rating by putting Meta-contracted GPUs in a separate borrower, while its own 2032 bonds yield about 16.7%, so Kona's debt case rests almost entirely on a named, creditworthy offtaker inside a ring-fenced SPV, not on Kona or its sponsor. Nvidia reportedly now wants end-customer rosters before allocating GPUs and can reclaim them if a build slips, which means any neocloud tenant Kona courts will need a signed end-customer and a credible power date at Kona's site before it can even get chips, so firm gas and first-power milestones become part of the offtake sale. Labs are also shopping for gas-at-the-plant sites abroad (JERA in Japan, GS Group in Korea), which supports the off-grid-abroad thesis but adds competitors with lower country risk than Argentina, where spreads sat near 900 bp on 30 November after a weak November.",
+  "stale": "Players tab: TensorWave row still says it signed 222 MW with Fermi America for 15 years, and the Fermi America row still describes that lease and AMD's credit support for it; Fermi's Q3 10-Q says the lease terminated on 10 November, so AMD's support falls away with it. Financing tab and Players tab: the AMD strategic-capital row still lists credit support behind TensorWave's 222 MW Fermi lease. Financing tab: CoreWeave unsecured bonds near 80 cents and about 15% yield, and the CDS record of about 1,128 to 1,195 bp, are out of date; the 2032 notes are now below 75 cents (about 16.7%) and CDS made new highs last week. Financing tab loan list should add the $4.3B Meta-backed CoreWeave loan at about SOFR+325, offered at 98.5 to 99, six years, expected investment grade.",
+  "title": "Contract-backed debt holds while parent credit cracks and Nvidia gates supply"
+}

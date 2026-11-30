@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Anthropic reportedly nears a non-binding LOI to anchor GS Group's planned 2.4 GW Donghae campus in Korea, possibly with an equity stake; ground was broken 28 November (single source).",
+      "company": "Anthropic / GS Group",
+      "date": "2026-11-30",
+      "direction": "supports",
+      "numbers": "No lease terms or capacity allocation disclosed; the 2.4 GW is a design target.",
+      "segment": "developer",
+      "source": "Chip Dispatch, citing Hankyung",
+      "url": "https://chipdispatch.com/articles/anthropic-nears-anchor-deal-at-gs-s-2-4-gw-donghae-ai-data-center"
+    },
+    {
+      "claim": "JERA's talks on plant-site data centers in Japan include Anthropic, Meta, Amazon, Microsoft and Google.",
+      "company": "JERA",
+      "date": "2026-11-27",
+      "direction": "neutral",
+      "numbers": "Labs are now being courted as anchor tenants for overseas power projects alongside hyperscalers; nothing binding.",
+      "segment": "energy",
+      "source": "TFTC, citing Nikkei Asia",
+      "url": "https://www.tftc.io/jera-ai-data-centers-japan-gas-plants-anthropic-meta"
+    },
+    {
       "claim": "Anthropic priced its IPO at $83, above the $70-78 range, selling 980 million shares for $81.3B plus a $26B concurrent private placement.",
       "company": "Anthropic",
       "date": "2026-11-18",
@@ -208,7 +228,7 @@
   "order": 6,
   "question": "How exposed is the buildout to two labs?",
   "status": "strengthening",
-  "summary": "Exposure keeps rising, but the main buyer is now better funded: Anthropic raised $81.3B in its IPO at $83 plus a $26B placement (about $1.38T fully diluted), against about $900.9bn of compute and infrastructure commitments with $70.7bn due within a year. OpenAI took all 457 MW of TensorWave's AMD build. The buildout's credit now leans on one listed lab whose shares trade near the offer price, and the SpaceX deal's reported 90-day exits show commitments are less firm than headlines. Status stays strengthening.",
+  "summary": "Exposure keeps rising and is going international: Anthropic is reported near an anchor LOI at GS Group's 2.4 GW Donghae campus in Korea (single source) and is among the five buyers JERA is courting in Japan. Anthropic's IPO ($81.3B plus a $26B placement) gives it more capacity to pay, against about $900.9bn of compute commitments with $70.7bn due within a year, and OpenAI took all 457 MW of TensorWave's AMD build in mid-November. The buildout's credit increasingly leans on one listed lab, and reported 90-day exits in the SpaceX deal show commitments are softer than headlines. Status stays strengthening.",
   "title": "Concentration on Anthropic and OpenAI",
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }

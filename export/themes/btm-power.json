@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Musk said SpaceX is connecting Colossus 2 to TVA at 500 kV for nearly 1 GW more power, alongside its permitted 41-turbine Southaven gas plant.",
+      "company": "SpaceX",
+      "date": "2026-11-29",
+      "direction": "against",
+      "numbers": "The largest on-site gas builder is adding about 1 GW of grid supply against about 430 MW of disclosed compute draw: on-site gas used as a bridge, not a permanent substitute. No completion date given.",
+      "segment": "energy",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/11/29/spacex-colossus-2-tva-power-connection/"
+    },
+    {
+      "claim": "JERA's CEO confirmed talks with Anthropic, Meta, Amazon, Microsoft and Google on behind-the-meter data centers at its Tokyo-area LNG plants, following a 400 MW, roughly $15B Chiba MoU with Dell and RHAELM.",
+      "company": "JERA",
+      "date": "2026-11-27",
+      "direction": "supports",
+      "numbers": "No binding deal with any of the five; Chiba targets first operations around 2028 and its Apollo financing has not closed.",
+      "segment": "energy",
+      "source": "TFTC, citing Nikkei Asia",
+      "url": "https://www.tftc.io/jera-ai-data-centers-japan-gas-plants-anthropic-meta"
+    },
+    {
+      "claim": "More than 100 behind-the-meter gas plants announced for US data centers, over 115 GW, mostly since 2025; BNEF counts 181 GW announced worldwide.",
+      "company": "US developers (Cleanview data)",
+      "date": "2026-11-24",
+      "direction": "neutral",
+      "numbers": "Only 4.9 GW is operating and 15.8 GW under construction, so delivered capacity is a small fraction of announcements; very few plans use combined cycle as equipment shortages push developers to less efficient units, and on-site gas is framed as a 5-7 year bridge to grid.",
+      "segment": "energy",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
+    },
+    {
       "claim": "Pampa incorporated Pampa AI S.A.U. to build data centers on about 800 MW of its generation and Vaca Muerta gas, starting at Loma La Lata, with bylaws covering GPU imports, IaaS, GPU-as-a-Service and acting as a wholesale power agent.",
       "company": "Pampa Energia",
       "date": "2026-11-23",
@@ -284,7 +314,7 @@
   "order": 4,
   "question": "How fast are on-site and gas-to-compute builds scaling, and at what cost?",
   "status": "strengthening",
-  "summary": "On-site gas is mainstream and the largest buyers now own the equipment: Anthropic committed $3.4bn to 1.7 GW of generators (FT), INNIO took one developer to 1.72 GW of engines, SpaceX plans 20 GW of its own power, and Cipher is laying gas laterals for up to 2.5 GW. Equipment is the bottleneck: heavy-duty turbines are sold out through 2030 and gensets into late 2028, and Anthropic now flags competition for gas and pipeline capacity in its own filing. Permits are being won (Mississippi upheld SpaceXAI's 41-turbine Southaven plant on 10 November) but temporary turbines are not exempt as mobile sources. Costs remain high, about $150-200 per MWh off-grid in Texas, so it wins on speed, not price. Status unchanged.",
+  "summary": "On-site gas is mainstream and spreading abroad, but delivery lags announcements badly. Cleanview counts over 115 GW of US behind-the-meter gas announced against only 4.9 GW operating and 15.8 GW under construction, with most plans using less efficient simple-cycle units because combined-cycle equipment is sold out. Buyers own the equipment (Anthropic's $3.4bn for 1.7 GW) and JERA is now pitching Anthropic, Meta, Amazon, Microsoft and Google on plant-site data centers in Japan. SpaceX, the biggest on-site builder, is now adding nearly 1 GW of TVA grid supply at Colossus 2, which supports the view that gas is a 5-7 year bridge that wins on speed, not price (about $150-200 per MWh off-grid in Texas). Status unchanged: strengthening, with the build-out gap as the main caveat.",
   "title": "Behind-the-meter and gas-to-compute",
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }

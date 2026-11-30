@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "Morgan Stanley and MUFG launched a six-year $4.3B loan secured by GPUs under CoreWeave's Meta contract, held in a separate borrower and expected to rate investment grade; orders exceeded the size.",
+      "company": "CoreWeave",
+      "date": "2026-11-30",
+      "direction": "supports",
+      "numbers": "Priced at benchmark + 325 bps, offered at 98.5-99, while CoreWeave's own 2032 notes trade below 75 cents (about 16.7%): the same company's money costs roughly half as much when Meta's credit sits behind it.",
+      "segment": "financing",
+      "source": "Stocktwits, citing Bloomberg",
+      "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-reportedly-launches-4-3-b-loan-sale-to-finance-nvidia-gp-us/cNR4kvbR985"
+    },
+    {
       "claim": "Signed an 18-year lease for 150 MW of critical IT with an unnamed investment-grade hyperscaler, about $5.4B base-term revenue ($12.7B with renewals); says pricing beats its prior leases; to be funded through its $5B Macquarie equity partnership then project debt.",
       "company": "Applied Digital",
       "date": "2026-11-23",
@@ -382,21 +392,12 @@
       "segment": "neocloud",
       "source": "TheEnergyMag",
       "url": "https://www.theenergymag.com/news/2026-08-11/coreweave-ai-2-6-billion-wider-spread"
-    },
-    {
-      "claim": "Phase II notes against an unbacked CoreWeave lease priced at 9.875%, the most expensive project debt among landlords.",
-      "company": "Galaxy",
-      "date": "2026-07-24",
-      "direction": "supports",
-      "segment": "developer",
-      "source": "CryptoSlate",
-      "url": "https://cryptoslate.com/the-brutal-346m-math-behind-galaxys-high-stakes-race-to-build-coreweaves-texas-ai-mega-center/"
     }
   ],
   "order": 1,
   "question": "Does the tenant's credit, not the asset, set what developers and neoclouds pay to borrow?",
   "status": "strengthening",
-  "summary": "This week sharpened the split rather than changing it: Applied Digital signed an 18-year investment-grade lease at about $167 per kW-month with better pricing and will fund it with project debt, and Apollo and Goldman placed $44B of SpaceX chip notes oversubscribed, while CoreWeave's CDS reached about 1,233 bps against Oracle's 328. Apollo's Rowan says many neocloud projects lose capital access without Nvidia as guarantor, and Nvidia's support now attaches only after completion. Debt backed by investment-grade contracts prices near 6-7%, unwrapped GPU debt 9-11% or more, and some lenders are rationing even backstopped loans. Status unchanged.",
+  "summary": "Confirmed again this week at the sharpest spread yet: CoreWeave launched a $4.3B six-year loan against Meta-contracted GPUs at about benchmark + 325 bps, expected investment grade and oversubscribed, while its own 2032 notes yield about 16.7%. Earlier, Applied Digital's 18-year IG lease at about $167 per kW-month, $44B of oversubscribed SpaceX chip notes and Google's backstop of TeraWulf's Anthropic leases all priced on the tenant or guarantor, not the asset. Contract-backed IG debt sits near 6-7%, unwrapped GPU debt at 9-11% or more, and parent-level neocloud paper at distress yields. Evidence from July to mid-August was folded into this verdict to keep the ledger at 40 items. Status unchanged: strengthening.",
   "title": "Tenant credit sets the cost of capital",
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }

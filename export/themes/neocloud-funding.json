@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "CoreWeave can still raise asset-level debt: a $4.3B Meta-backed GPU loan launched and was reported covered.",
+      "company": "CoreWeave",
+      "date": "2026-11-30",
+      "direction": "neutral",
+      "numbers": "Parent paper keeps deteriorating: 2032 notes below 75 cents (about 16.7%) and five-year CDS at new highs the prior week. Management says it will not use unsecured markets at current yields, so new money comes only where a strong customer stands behind it.",
+      "segment": "financing",
+      "source": "Stocktwits, citing Bloomberg",
+      "url": "https://stocktwits.com/news-articles/markets/equity/core-weave-reportedly-launches-4-3-b-loan-sale-to-finance-nvidia-gp-us/cNR4kvbR985"
+    },
+    {
+      "claim": "The Information reports Nvidia now requires neoclouds to name end customers and per-tenant capacity before allocating Blackwell-class GPUs, and can reclaim and reassign chips if a build slips (single source; Nvidia has not confirmed).",
+      "company": "Nvidia",
+      "date": "2026-11-29",
+      "direction": "against",
+      "numbers": "Adds a supply-side condition to financing: a neocloud without a named, creditworthy tenant and an on-time site may not get chips at all, on top of Nvidia's $32B of commitments that attach only after financing.",
+      "segment": "neocloud",
+      "source": "explainx.ai, relaying The Information",
+      "url": "https://explainx.ai/blog/nvidia-neocloud-customer-lists-gpu-allocation-november-2026"
+    },
+    {
+      "claim": "After the BIS remote-access rule took effect 19 November, lenders froze Aolani's $480M GPU loan for a ByteDance-serving Malaysian site; some Bridge Data Centers lenders delayed an upsized $6.6B loan and a fund left a $300M GMI Cloud loan.",
+      "company": "Aolani Cloud / Bridge Data Centers",
+      "date": "2026-11-26",
+      "direction": "against",
+      "numbers": "Asia-Pacific data center lending exceeds $49B; existing sites have until about 17 February 2027 to obtain licenses, so this may be a pause rather than a closure.",
+      "segment": "financing",
+      "source": "24/7 Wall St. via Yahoo Finance, citing Bloomberg",
+      "url": "https://finance.yahoo.com/technology/ai/articles/u-chip-rule-now-hitting-132829525.html"
+    },
+    {
       "claim": "Board reinstated Jensen Huang as CEO on 23 Nov; Kress returns to CFO. Goldman says it remains to be seen whether Nvidia keeps striking multi-party ecosystem deals at the same scale.",
       "company": "Nvidia",
       "date": "2026-11-23",
@@ -362,39 +392,12 @@
       "direction": "supports",
       "segment": "developer",
       "source": "Weekly briefing, 19 Oct"
-    },
-    {
-      "claim": "Banks would not underwrite Volta's $3.7B GPU term loan, selling it best-efforts at about 11.2% to 11.75%.",
-      "company": "Volta",
-      "date": "2026-10-14",
-      "direction": "against",
-      "numbers": "Only the $1.3B lease-backed piece was guaranteed (single source).",
-      "segment": "financing",
-      "source": "BigGo Finance, citing PitchBook LCD",
-      "url": "https://finance.biggo.com/news/5b44ab5d-e597-4f4b-94cf-47a5ae305bac"
-    },
-    {
-      "claim": "Closed a $1B loan at 6.78% fixed, rated Baa1, against contracts with two investment-grade customers, and is raising up to $4B of equity.",
-      "company": "Lambda",
-      "date": "2026-10-01",
-      "direction": "against",
-      "segment": "neocloud",
-      "source": "Weekly briefing, 12 Oct"
-    },
-    {
-      "claim": "SemiAnalysis says neocloud power contracting stalled from Q3 2025 as credit tightened.",
-      "company": "Neoclouds",
-      "date": "2026-07-09",
-      "direction": "supports",
-      "segment": "neocloud",
-      "source": "Catalyst",
-      "url": "https://www.youtube.com/watch?v=b5YnPsBxgjA"
     }
   ],
   "order": 5,
   "question": "Can neoclouds keep raising money below what their assets earn?",
   "status": "weakening",
-  "summary": "Still weakening: CoreWeave's CDS widened to about 1,233 bps on 20 November with its 2031 bonds near 16%, Apollo's Rowan warned of an existential crisis for neoclouds without Nvidia's guarantees, and Nvidia's $32B of neocloud commitments now attach only after financing and acceptance. Banks are selling or insuring data center loans and CoreWeave and Nebius are funding largely from customer prepayments. Huang's reinstatement on 23 November lifted the stocks about 20% but did not change the conditional terms; whether he restores multi-party deal-making is the swing factor. Status unchanged.",
+  "summary": "Still weakening at the parent level, though contract-backed money keeps flowing. CoreWeave launched a $4.3B Meta-backed GPU loan at about benchmark + 325 bps while its 2032 notes trade near 16.7% and its CDS set new highs; management says it will not issue unsecured debt at these yields. Supply is becoming a financing condition too: Nvidia reportedly requires named end customers before allocating GPUs and can reclaim chips if builds slip (single source), and the US remote-access rule froze several Asian GPU loans. Neoclouds can raise below asset returns only when a hyperscaler or lab contract is the collateral. Older evidence from July to early October was folded into this summary to keep 40 items. Status unchanged.",
   "title": "Neocloud funding access",
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }
