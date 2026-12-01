@@ -1,0 +1,286 @@
+Private Credit
+Publications
+
+Topics & Insights
+
+About Ratings
+
+Company
+
+KBRA Analytics
+
+Alerts
+
+ 
+Search by Publication, Transaction, Issuer, CUSIP
+There are no results which meet that search criteria.
+Research Report|22 Jun 2026
+AI Compute Financings: Evaluating Re-Leasing Risk for GPUs and TPUs
+Kroll Bond Rating Agency
+AI Compute Financings: Evaluating Re-Leasing Risk for GPUs and TPUs
+22 Jun 2026
+Table of Contents
+Key Takeaways
+What Is Being Financed
+Why Re-Leasing Matters
+Useful Life Versus Economic Life
+Why Would a Customer Lease Older Chips
+Chip Fungibility
+Power Cost Per Unit of Compute
+Refresh Strategies
+Evaluating Re-Leasing Potential
+Conclusion
+The growth of artificial intelligence (AI) is creating a new category of digital infrastructure financing. These transactions are not simply data center financings or traditional equipment loans; they sit at the intersection of the two. The data center provides power, cooling, fiber connectivity, security, and the physical operating environment, while graphic processing units (GPU), tensor processing units (TPU), networking equipment, storage, and the software stack deliver the compute capacity that ultimately drives revenue.
+
+That distinction matters because data center and compute equipment depreciate on different timelines. A well-located data center with scarce power can remain valuable for decades. A GPU or TPU cluster may physically operate for many years, but its economic relevance can decline much faster as next-generation chips deliver more computing power per watt, support newer software libraries, or become the prevailing standard for AI workloads.
+
+For project finance lenders and investors, the central re-leasing question is not whether the chips still work, but whether customers would still want to use them after the original contract period ends. That analysis begins with identifying the likely customer, assessing whether the equipment remains useful for that customer’s workloads, and determining whether the pricing remains attractive relative to newer alternatives after accounting for power costs, operating expenses, downtime, and any reconfiguration needed to keep the equipment competitive.
+
+Key Takeaways
+Useful life and economic life are different. GPUs and TPUs may physically operate beyond the original contract term, but re-leasing value depends on whether they remain competitive for specific workloads at an attractive price.
+Re-leasing is fundamentally a customer decision. The key credit question is not whether the chips still function, but whether a customer would choose to continue using the compute capacity when the initial contract expires.
+Older chips can still be valuable, but usually for different workloads. Prior-generation chips may be less suitable for frontier model training but may remain useful for inference, fine-tuning, testing, enterprise AI applications, batch processing, or research.
+Re-leasing credit is strongest when there is a clear customer rationale. The most supportive cases include high utilization near contract maturity, meaningful switching costs, workloads that do not require the newest chips, or a credible refresh path.
+Power cost matters because they affect the all-in cost of compute. Even if an older chip can be leased at a lower nominal price, customers will compare the all-in cost per useful unit of compute, including performance, power efficiency, reliability, and availability.
+What Is Being Financed
+AI compute financings typically involve a borrower that owns or finances high-performance computing equipment installed in one or more data centers. The financed assets may include GPUs, TPUs, specialized processors that perform the calculations required for AI training and inference, servers, networking fabric, storage, liquid-cooling interfaces, warranties, and software or operational rights needed to keep the cluster available.
+
+The customer usually contracts for access to compute capacity rather than ownership of the chips themselves. As a result, the customer’s decision is more like a lease or service renewal: does the customer still need the capacity, is it competitively priced, and would moving the workload elsewhere be disruptive or uneconomic? Accordingly, this report generally refers to re-leasing compute capacity rather than re-leasing the chips themselves, even though the value of that capacity depends heavily on the underlying equipment.
+
+This is where GPU and TPU financings differ from traditional data center financings. In a data center financing, re-leasing analysis often begins with the building and the site: power, location, connectivity, and lease economics. In an AI compute financing, the analysis begins with the compute asset: the chip generation, workload suitability, software ecosystem, operating requirements, and remaining economic life.
+
+Why Re-Leasing Matters
+Re-leasing matters when the value of the financing depends on continued use of the equipment after the original customer contract period. This may occur through an extension of the existing contract, a renewal by the same customer at a lower price, a replacement customer leasing the capacity, or a refresh of the site with newer chips. These outcomes represent different credit stories. Same-customer extension depends primarily on workload fit, pricing, and switching costs. Third-party re-leasing depends more heavily on fungibility, market depth, and the ability of another customer or operator to use the equipment. A refresh strategy depends on the value of the site, the availability of power, and the feasibility of replacing older equipment with newer chips.
+
+The re-leasing analysis should therefore answer four questions.
+
+Figure #1
+Key Questions for Re-Leasing Analysis
+Question
+What the Analysis Should Demonstrate
+Who would use the capacity after the 
+original contract?
+Same-customer extension/refresh, or identifiable third-party demand.
+Why would that customer choose 
+this equipment?
+Workload fit, discounted pricing, immediate availability, switching costs, limited 
+access to powered capacity elsewhere, or refresh strategy supported by 
+continued customer need.
+What price would make sense for the customer?
+Pricing that reflects chip generation, performance, power efficiency, and 
+available alternatives.
+Why would the lease extend rather 
+than migrate?
+Evidence that staying is easier, cheaper, faster, or operationally safer than 
+moving to a different platform.
+Source: KBRA
+Useful Life Versus Economic Life
+A central concept in AI compute finance is the difference between useful life and economic life.
+
+Useful life refers to how long the equipment can physically operate. A GPU server may still turn on, process workloads, and remain technically functional after five, six, or seven years if it has been properly maintained.
+
+Economic life refers to how long that equipment remains attractive to customers relative to available alternatives. A chip can be physically functional but economically outdated if newer chips deliver materially better performance, a lower cost per unit of compute, or broader software compatibility.
+
+For example, assume a GPU cluster is placed into service under a five-year contract. At the end of year five, the chips may still function. The relevant re-leasing question is whether they remain suitable for the customer’s workloads. If the customer is running frontier training workloads that require the newest accelerators, an extension may be unlikely. However, if the customer is running inference, fine-tuning, internal AI applications, or batch workloads, the older chips may still be attractive at a lower price.
+
+Figure #2
+Re-Leasing Scenarios for AI Chips
+Situation
+Useful Life
+Economic Life
+Re-Leasing Implication
+Chips still operate and remain useful for the 
+customer’s workload
+Yes
+Yes
+Extension may be supportable, 
+especially at a lower price.
+Chips still operate, but only for lower-priority or 
+less demanding workloads
+Yes
+Partial
+Re-leasing may be possible, but likely at 
+discounted pricing.
+Chips still operate, but newer alternatives are 
+much more efficient and widely available
+Yes
+Weak
+Extension depends on a deep discount 
+or specific switching costs.
+Chips are no longer competitive, but the site has 
+scarce power and can host new chips
+Old chips: weak
+New chips: possible
+Value shifts from re-leasing old chips to 
+refreshing the site.
+Source: KBRA
+This distinction is critical. If a financing assumes revenue beyond the initial contract, the analysis should identify whether that revenue is expected to come from an extension using the existing chips, third-party re-leasing, or a refresh strategy. Each presents a different credit story.
+
+Why Would a Customer Lease Older Chips
+A customer does not extend simply because the equipment exists. The customer extends because the equipment remains useful and the economics make sense.
+
+There are several reasons a customer may continue using older GPUs or TPUs.
+
+First, not all AI workloads require the newest chips. Frontier model training is usually the most demanding use case and may require the latest generation of accelerators. However, many workloads can remain economical on older equipment, including inference, fine-tuning, model testing, internal enterprise AI applications, batch processing, and academic or research use cases.
+
+Second, older chips may be attractive if priced appropriately. The customer is not only comparing the absolute performance of older chips with newer generations. Rather, it is comparing the cost per unit of useful compute. If a prior-generation cluster can perform the required task at a lower effective cost, extending may be the rational choice.
+
+Third, availability can matter as much as performance. A customer may prefer immediate access to an operating cluster over waiting for newer chips, new data center capacity, or a new power interconnection. In constrained markets, available powered compute can retain value even when it is not the newest generation.
+
+Fourth, switching costs can support renewal. If the customer has integrated the cluster into its data pipelines, security framework, model workflows, monitoring systems, and operating processes, migration may require time, testing, approvals, and pose operational risk. The more embedded the cluster is in production workloads, the more likely a discounted extension is.
+
+Figure #3
+Customer Considerations Supporting Extension
+Customer Consideration
+Why It Supports Extension
+Workload does not require the 
+newest chip
+Older chips may remain sufficient for inference, testing, fine-tuning, or enterprise AI.
+Discounted price 
+creates value
+A customer may accept lower performance if the cost per useful unit of compute 
+is attractive.
+Immediate availability
+Operating capacity available today may be worth more than waiting for newer equipment.
+Switching costs
+Migration may require security review, data movement, testing, workflow changes, and 
+operational downtime.
+High utilization near 
+contract maturity
+Continued usage late in the term suggests the equipment remains relevant.
+Limited alternative 
+powered capacity
+Scarcity of power or data center space may make extension more attractive.
+Source: KBRA
+Chip Fungibility
+Fungibility refers to how easily equipment can be used by different customers, operators, and workloads. The more fungible the equipment, the broader the potential re-leasing market.
+
+Broadly adopted GPUs generally have stronger fungibility because they benefit from a large software ecosystem, wide developer familiarity, multiple operators, and a broader set of potential workloads. TPUs and other application-specific accelerators may have strong performance within a particular ecosystem but can be less marketable to third parties if they are tied to proprietary software, specific model architectures, or a single customer’s operating environment.
+
+Figure #4
+Fungibility Considerations
+More Fungible
+Less Fungible
+Broadly adopted GPU platform
+Customer-specific TPU or ASIC
+Standard software ecosystem
+Proprietary software stack
+Multiple potential operators
+Original sponsor required to operate
+Transferable warranties and maintenance
+Non-transferable support rights
+Useful for many workloads
+Optimized for one customer or model architecture
+Source: KBRA
+For less fungible assets, the analysis should place greater emphasis on the same-customer extension rationale or a clearly identified user base that can operate the equipment, rather than assuming a broad third-party market.
+
+Power Cost Per Unit of Compute
+Power matters because customers ultimately evaluate the all-in cost of compute. Older chips may have a lower lease price, but they may also be less power efficient. If they consume more power per unit of useful output, their cost advantage can narrow or disappear.
+
+The customer’s decision is based on the delivered cost of the workload, not merely the nominal lease rate.
+
+Figure #5
+Illustrative Economics of Older vs. Newer Chip Clusters
+Item
+Newer Chip Cluster
+Older Chip Cluster
+Gross compute price per unit
+$1.00 
+$0.55 
+Relative compute output per rack
+100%
+55%
+Power cost per rack
+$0.20 
+$0.18 
+Power cost per unit of compute
+$0.20 
+$0.33 
+Other operating cost per unit
+$0.15 
+$0.15 
+Net margin
+$0.65 
+$0.07 
+Source: KBRA
+Power can therefore change the answer. If older chips consume nearly as much power as newer chips but produce less useful compute, the customer may require a larger discount. In markets with high power costs, older equipment may need to be priced more aggressively to remain competitive.
+
+Refresh Strategies
+Re-leasing existing chips is only one potential outcome at contract maturity. In some situations, refreshing the compute equipment while retaining the underlying site, power allocation, customer relationship, and operating platform may be the more likely outcome.
+
+A refresh strategy may be more supportable when the existing chips are approaching economic obsolescence, but the site continues to benefit from scarce power, established operations, and ongoing customer demand. In these cases, the value proposition may shift from extending the life of the existing equipment to replacing it with newer generations of compute.
+
+From a credit perspective, refresh assumptions are strongest when the timing, funding source, customer demand, and technical feasibility of the upgrade are clearly identified. Absent these factors, a refresh should not be assumed as a substitute for demonstrated re-leasing demand.
+
+Evaluating Re-Leasing Potential
+The central re-leasing question is whether a customer will continue to use the compute capacity at contract maturity. In KBRA's view, four factors generally drive the answer.
+
+Figure #6
+Re-Leasing Risk Assessment Framework
+Factor
+Core Question
+Stronger Case
+Weaker Case
+Economic usefulness
+Are the chips still suitable for the 
+customer’s workload?
+Workload remains compatible with 
+older chips; customer does not 
+need the latest generation.
+Workload requires newer chips or 
+better performance per watt.
+Customer demand 
+and fungibility
+Who else could use the capacity?
+Same customer likely to extend, or 
+broad third-party 
+market exists.
+Narrow user base or customer-
+specific architecture.
+Power and 
+refresh optionality
+Can the compute platform remain 
+economically competitive through 
+re-leasing or refresh?
+Attractive cost per unit of compute 
+relative to newer generations; 
+viable refresh path.
+Inferior compute economics or no 
+credible refresh path.
+Transition friction
+Would moving be disruptive?
+Customer has integrated 
+workflows, data, security, and 
+operations into the cluster.
+Customer can easily migrate 
+workloads to another platform.
+Source: KBRA
+A practical scoring approach can classify each factor as strong, average, or weak.
+
+Figure #7
+Overall Re-Leasing Profiles
+Overall 
+Re-Leasing 
+Profile
+Typical Characteristics
+Interpretation
+Strong
+Existing chips remain useful; same customer has reason to extend; equipment 
+is fungible; power/site are valuable; migration is disruptive.
+Extension or re-leasing is 
+commercially plausible.
+Average
+Chips can support some second-life workloads, but pricing likely falls and 
+customer universe is narrower.
+Extension may be possible, but 
+assumptions should be conservative.
+Weak
+Chips are near economic obsolescence; original customer has limited need; 
+third-party demand is uncertain; refresh capital is not identified.
+Re-leasing should be 
+viewed cautiously.
+Source: KBRA
+Conclusion
+GPU and TPU financings represent a natural evolution of digital infrastructure finance, but re-leasing risk requires a different lens than traditional data center finance. A data center may retain value because of its power, location, and connectivity. AI compute equipment retains value if it remains useful for specific workloads at a price customers are willing to pay.
+
+In KBRA's view, the central re-leasing question is straightforward: What characteristics would support continued demand for a GPU beyond the initial lease term? If that question can be answered with evidence around workload fit, switching costs, pricing, and refresh optionality, re-leasing can be a meaningful part of the credit story. If not, re-leasing should be viewed as uncertain residual value rather than durable project finance cash flow.
