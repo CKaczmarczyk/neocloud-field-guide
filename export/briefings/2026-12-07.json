@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "headline": "CoreWeave says its backlog is funded through 2027: $3B Jane Street equity, $4.3B DDTL at SOFR + 300, $1.5B new prepayment",
+      "segment": "financing",
+      "source": "CoreWeave via Business Wire; Bloomberg",
+      "summary": "Jane Street buys $3B of stock and pre-funded warrants at $60 plus 50M warrants struck at $95; the $4.3B delayed-draw loan, backed by contracted workloads reported to be Meta's, priced at SOFR + 300 after orders of about $8B. Total prepayments and deposits over the quarter top $10.5B; 2026 guidance reaffirmed ($13.0-13.3B revenue, $37-39B capex).",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+    },
+    {
+      "headline": "OpenAI trails Q4 target by about 20%; AI infrastructure stocks sell off",
+      "segment": "financing",
+      "source": "StockAnalysis (citing WSJ); 456X Research",
+      "summary": "WSJ reports OpenAI's annualized revenue was about $50B at end-November, flat since September and nearly 20% below its internal target, against about $750B of compute commitments; CFO Friar has reportedly warned about affording them. On 4 Dec CoreWeave fell 12%, Oracle 9%, Nvidia 8%, Nebius and IREN about 11%.",
+      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    },
+    {
+      "headline": "Nvidia CFO: we will be more selective with new cloud providers",
+      "segment": "neocloud",
+      "source": "456X Research",
+      "summary": "Colette Kress reportedly said Nvidia must be 'prudent' and 'selective' about new neoclouds as their cost of capital rises. Rests on one source fetched (456X Research summary); a Yahoo Finance piece reports Kress also said neoclouds are still needed.",
+      "url": "https://456xresearch.substack.com/p/nvidia-turns-pickier-on-neocloud"
+    },
+    {
+      "headline": "SpaceX signs Apollo GPU lease: up to $51.3B of equipment, about $43.6B principal at about 8.28%",
+      "segment": "financing",
+      "source": "456X Research (summarizing SpaceX 8-K)",
+      "summary": "8-K filed 4 Dec says the master finance lease was signed 1 Dec; 15% paid before each purchase, about five-year schedules, nominal buyout. Larger than the $40B commitment of October. Terms rest on one fetched source summarizing the 8-K.",
+      "url": "https://456xresearch.substack.com/p/nvidia-turns-pickier-on-neocloud"
+    },
+    {
+      "headline": "Neocloud list prices step up again: CoreWeave H100 to $8.07, Crusoe to $4.50",
+      "segment": "neocloud",
+      "source": "Thunder Compute",
+      "summary": "On 1 Dec CoreWeave raised its 8-GPU H100 node price to $8.07 per GPU-hour from $6.16 (A100 to $4.24 from $2.70), now above AWS on-demand; Crusoe H100 went to $4.50 from $3.90 and H200 to $5.40. Single source (a competitor's price tracker).",
+      "url": "https://www.thundercompute.com/blog/neoclouds-the-new-gpu-clouds-changing-ai-infrastructure"
+    },
+    {
+      "headline": "Hut 8 signs $7.2B, 18-year triple-net lease with an unnamed frontier lab on 200 MW",
+      "segment": "developer",
+      "source": "The Block",
+      "summary": "3% escalator, about $400M average annual NOI, two 10-year renewals (up to $21.3B); Hut 8 builds in-house for the first time, targets Q2 2027 completion and does not expect to issue equity. Contracted base-term value rises to $35.4B across 1.53 GW.",
+      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    },
+    {
+      "headline": "Williams signs Project Argo: 2.5 GW on-site gas power for an IG hyperscaler in Texas, 20-year term",
+      "segment": "energy",
+      "source": "Oil & Gas Journal",
+      "summary": "First power Q4 2028, phased to 2030, with new pipelines and Sequent managing gas supply. TD Cowen estimates Argo alone at about $7.4B; Williams' power book is now about $17B across more than 5 GW.",
+      "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project"
+    },
+    {
+      "headline": "Vistra, Diamondback and Helix: 486 MW islanded gas plant for a frontier lab, 15-year PPA, gas from the producer",
+      "segment": "energy",
+      "source": "Oil & Gas Journal",
+      "summary": "About $2.3B for phase one at Bryant Ranch near Midland; modular gas plus batteries, COD Q4 2027 ramping to Q2 2028, up to 800 MW grid link from 2029 after ERCOT Batch Zero. Diamondback supplies land, gas and recycled produced water. The closest US analogue to a Vaca Muerta producer-backed site.",
+      "url": "https://www.ogj.com/general-interest/companies/news/55422719/diamondback-commits-gas-water-infrastructure-for-west-texas-ai-data-center-project"
+    },
+    {
+      "headline": "SpaceX permit shows about 4.3 GW of Bloom fuel cells for a $24B Starbase data center",
+      "segment": "energy",
+      "source": "Energy Connects (citing Bloomberg)",
+      "summary": "TCEQ air-permit application filed 13 Nov, reported 30 Nov; SpaceX would own and operate the plant, which is about three times Bloom's installed base. A separate permit covers 35 gas turbines (750 MW) and an 8-mile Starpipe gas line due January 2027. No contract value disclosed.",
+      "url": "https://www.energyconnects.com/news/technology/2026/december/spacex-taps-bloom-energy-fuel-cells-for-24b-texas-ai-data-centre/"
+    },
+    {
+      "headline": "Argentina: YPF confirms data center talks; Súper RIGI Senate draft requires own power; country risk hits 977",
+      "segment": "financing",
+      "source": "La Nación",
+      "summary": "YPF's Marín said 'we are negotiating' a mega data center on surplus Vaca Muerta gas. The Súper RIGI (US$1B minimum, 15% income tax, full FX freedom from year 3, 30-year stability) passed Diputados; the Senate draft adds a self-supply requirement for electro-intensive projects and 20% local content. Country risk rose about 200 bps in November to 977 and external corporate and provincial bond issuance stopped; an IDB loan of $4B is under discussion.",
+      "url": "https://www.lanacion.com.ar/economia/confirmo-el-ceo-de-ypf-que-negocia-la-llegada-de-datacenters-a-la-argentina-nid02122026/"
+    }
+  ],
+  "kona": "The week split the market by credit: OpenAI's revenue stall hit OpenAI-exposed names and Nvidia said it will be pickier about neocloud customers, while debt backed by IG contracts (CoreWeave's Meta-backed loan at SOFR + 300, oversubscribed 2x) and leases to frontier labs (Hut 8, 18 years) kept clearing. For Kona this hardens the plan rather than changing it: lead with a lease or power contract to an investment-grade lab or hyperscaler with a backstop, not to a neocloud that depends on one weak customer, and price debt off that tenant. Two Argentina items cut both ways: the Súper RIGI is now in extraordinary sessions with a Senate draft that requires electro-intensive projects to bring their own generation (Kona's model), but country risk jumped about 200 bps in November to 977 and external corporate issuance stopped, so any Argentine-side debt in 2027 needs a DFI or tenant guarantee to price.",
+  "stale": "Kona and Financing tabs: Argentina country risk described as settled near 600 bps (peak 655 on 2 Oct); it is now about 977 per La Nación (6 Dec). Players tab, SpaceX profile: the $40B Apollo package described as being sought and closing in 2027; SpaceX signed the lease on 1 Dec for up to $51.3B of equipment and about $43.6B of principal at about 8.28%. Models tab GPU rental table: the H100 range tops out at $6.16, which was CoreWeave's pre-1 Dec node price; it is now $8.07. Financing tab: add CoreWeave DDTL 4.5 at SOFR + 300 between DDTL 4.0 (SOFR + 225) and DDTL 5.5 (SOFR + 550). Players tab, Hut 8: contracted base-term value now $35.4B across 1.53 GW after the 1 Dec lease.",
+  "title": "OpenAI wobbles, contracted credit still clears, and gas-to-power goes gigawatt"
+}

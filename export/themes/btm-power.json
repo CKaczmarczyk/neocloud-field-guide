@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Williams signed definitive agreements for Project Argo, 2.5 GW of on-site gas generation with new pipelines for an unnamed IG hyperscaler in Texas, first power Q4 2028, 20-year term from 2030.",
+      "company": "Williams",
+      "date": "2026-12-02",
+      "direction": "supports",
+      "numbers": "TD Cowen estimates about $7.4B for Argo, about $3,000 per kW; Williams' power book is about $17B for more than 5 GW.",
+      "segment": "energy",
+      "source": "Oil & Gas Journal",
+      "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project"
+    },
+    {
+      "claim": "JV to supply 486 MW of islanded modular gas plus batteries to a frontier lab at Bryant Ranch, Midland, on a 15-year PPA; Diamondback supplies land, gas and recycled produced water; COD Q4 2027, grid link up to 800 MW from 2029.",
+      "company": "Vistra / Diamondback / Helix",
+      "date": "2026-12-02",
+      "direction": "supports",
+      "numbers": "About $2.3B for phase one, roughly $4,700 per kW if it is all power; the release does not split power from data-center spend.",
+      "segment": "energy",
+      "source": "Oil & Gas Journal",
+      "url": "https://www.ogj.com/general-interest/companies/news/55422719/diamondback-commits-gas-water-infrastructure-for-west-texas-ai-data-center-project"
+    },
+    {
+      "claim": "SpaceX's TCEQ air-permit application shows about 4.3 GW of Bloom fuel cells for a $24B Starbase data center, alongside a separate permit for 35 gas turbines (750 MW) and an 8-mile gas line due January 2027.",
+      "company": "SpaceX / Bloom Energy",
+      "date": "2026-11-30",
+      "direction": "supports",
+      "numbers": "4.3 GW is about three times Bloom's installed base; analysts cite about 2 GW a year of Bloom manufacturing capacity, so delivery would take years.",
+      "segment": "energy",
+      "source": "Energy Connects (citing Bloomberg)",
+      "url": "https://www.energyconnects.com/news/technology/2026/december/spacex-taps-bloom-energy-fuel-cells-for-24b-texas-ai-data-centre/"
+    },
+    {
       "claim": "Musk said SpaceX is connecting Colossus 2 to TVA at 500 kV for nearly 1 GW more power, alongside its permitted 41-turbine Southaven gas plant.",
       "company": "SpaceX",
       "date": "2026-11-29",
@@ -314,7 +344,7 @@
   "order": 4,
   "question": "How fast are on-site and gas-to-compute builds scaling, and at what cost?",
   "status": "strengthening",
-  "summary": "On-site gas is mainstream and spreading abroad, but delivery lags announcements badly. Cleanview counts over 115 GW of US behind-the-meter gas announced against only 4.9 GW operating and 15.8 GW under construction, with most plans using less efficient simple-cycle units because combined-cycle equipment is sold out. Buyers own the equipment (Anthropic's $3.4bn for 1.7 GW) and JERA is now pitching Anthropic, Meta, Amazon, Microsoft and Google on plant-site data centers in Japan. SpaceX, the biggest on-site builder, is now adding nearly 1 GW of TVA grid supply at Colossus 2, which supports the view that gas is a 5-7 year bridge that wins on speed, not price (about $150-200 per MWh off-grid in Texas). Status unchanged: strengthening, with the build-out gap as the main caveat.",
+  "summary": "Gigawatt-scale gas-to-power is now contracted, not just announced: Williams' Project Argo (2.5 GW, 20 years, IG hyperscaler), the Vistra-Diamondback-Helix 486 MW islanded plant with a producer supplying gas and water (15-year PPA to a frontier lab), and SpaceX's 4.3 GW Bloom fuel-cell permit at Starbase. Delivery still lags: Cleanview counts over 115 GW announced against 4.9 GW operating, Argo's first power is late 2028, and Bloom would need years to build 4.3 GW. Costs implied this week run about $3,000-4,700 per kW. The producer-backed Midland model is the closest analogue yet to a Vaca Muerta site. Status unchanged: strengthening.",
   "title": "Behind-the-meter and gas-to-compute",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

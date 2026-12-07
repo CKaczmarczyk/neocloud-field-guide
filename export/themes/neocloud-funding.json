@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "CoreWeave sold $3B of stock and pre-funded warrants to Jane Street at $60 plus 50M warrants struck at $95, took about $650M via its ATM in Q4 and expects a $1.5B+ prepayment; says parent capital for its backlog is now covered through 2027.",
+      "company": "CoreWeave",
+      "date": "2026-12-07",
+      "direction": "supports",
+      "numbers": "Management frames it as a 25% premium to the 4 Dec close; the buyer is also a customer, so the equity is partly customer-funded, alongside more than $10.5B of prepayments in a quarter.",
+      "segment": "financing",
+      "source": "CoreWeave via Business Wire",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+    },
+    {
+      "claim": "Nvidia's CFO reportedly said Nvidia will be prudent and selective with new cloud providers as their cost of capital rises (single source).",
+      "company": "Nvidia",
+      "date": "2026-12-04",
+      "direction": "against",
+      "numbers": "Consistent with the reported end-customer and reclaim conditions on GPU allocation from late November.",
+      "segment": "neocloud",
+      "source": "456X Research",
+      "url": "https://456xresearch.substack.com/p/nvidia-turns-pickier-on-neocloud"
+    },
+    {
+      "claim": "After WSJ reported OpenAI's revenue stall, CoreWeave fell 12.2%, Nebius 11.5% and IREN 11.2% on 4 December.",
+      "company": "CoreWeave / Nebius / IREN",
+      "date": "2026-12-04",
+      "direction": "against",
+      "numbers": "Equity markets are pricing neocloud funding off their largest customers' health, not their own backlogs.",
+      "segment": "neocloud",
+      "source": "456X Research",
+      "url": "https://456xresearch.substack.com/p/nvidia-turns-pickier-on-neocloud"
+    },
+    {
       "claim": "CoreWeave can still raise asset-level debt: a $4.3B Meta-backed GPU loan launched and was reported covered.",
       "company": "CoreWeave",
       "date": "2026-11-30",
@@ -365,39 +395,12 @@
       "segment": "neocloud",
       "source": "CNBC, via Slicast",
       "url": "https://slicast.com/article/23ctzb"
-    },
-    {
-      "claim": "Unsecured notes trade near 80 cents (about 15% yield) and five-year CDS hit about 1,128–1,195 bps, implying roughly 45–60% odds of default within five years.",
-      "company": "CoreWeave",
-      "date": "2026-10-20",
-      "direction": "supports",
-      "segment": "neocloud",
-      "source": "JunkBondInvestor",
-      "url": "https://www.junkbondinvestor.com/p/coreweave-crwv-34-billion-of-equity"
-    },
-    {
-      "claim": "Microsoft ended its anchor lease at Nscale's 90 MW Loughton site after the grid date slipped to the early-to-mid 2030s, weeks before Nscale's NYSE IPO at up to $35B.",
-      "company": "Nscale",
-      "date": "2026-10-18",
-      "direction": "against",
-      "numbers": "Microsoft and Anthropic are about 85% of Nscale's backlog; Nscale says other contracts are unaffected.",
-      "segment": "neocloud",
-      "source": "Tech Times, citing The Telegraph",
-      "url": "https://www.techtimes.com/articles/329207/20261019/microsoft-exits-nscales-uk-flagship-grid-cant-supply-power-until-2030s-ipo-risk.htm"
-    },
-    {
-      "claim": "Firmus pulled a near-$5B IPO and AirTrunk delayed its REIT listing to 2027.",
-      "company": "Firmus, AirTrunk",
-      "date": "2026-10-16",
-      "direction": "supports",
-      "segment": "developer",
-      "source": "Weekly briefing, 19 Oct"
     }
   ],
   "order": 5,
   "question": "Can neoclouds keep raising money below what their assets earn?",
   "status": "weakening",
-  "summary": "Still weakening at the parent level, though contract-backed money keeps flowing. CoreWeave launched a $4.3B Meta-backed GPU loan at about benchmark + 325 bps while its 2032 notes trade near 16.7% and its CDS set new highs; management says it will not issue unsecured debt at these yields. Supply is becoming a financing condition too: Nvidia reportedly requires named end customers before allocating GPUs and can reclaim chips if builds slip (single source), and the US remote-access rule froze several Asian GPU loans. Neoclouds can raise below asset returns only when a hyperscaler or lab contract is the collateral. Older evidence from July to early October was folded into this summary to keep 40 items. Status unchanged.",
+  "summary": "Still weakening for anyone without a top-tier customer, but the leader shows the escape route: CoreWeave raised $3B of equity from Jane Street (also a customer) plus $650M of ATM stock and expects $1.5B more in prepayments, and says parent funding for its backlog is covered through 2027; its $4.3B Meta-backed loan priced at SOFR + 300. Against that, Nvidia's CFO says it will be selective about new neoclouds (single source) and neocloud stocks fell about 11-12% on 4 December when OpenAI's revenue stall was reported. Neoclouds raise below asset returns only when a hyperscaler or lab contract, or a customer's own balance sheet, stands behind them. Status unchanged.",
   "title": "Neocloud funding access",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

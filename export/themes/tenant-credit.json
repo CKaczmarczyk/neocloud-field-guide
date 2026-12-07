@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "CoreWeave priced its $4.3B DDTL 4.5, backed by contracted customer workloads, at SOFR + 300 bps; Bloomberg reported orders above $8B.",
+      "company": "CoreWeave",
+      "date": "2026-12-07",
+      "direction": "supports",
+      "numbers": "Same week CoreWeave stock fell 12% and it sold equity at a level management calls a premium: the contract-backed loan cleared about 250 bps inside the parent's own credit.",
+      "segment": "financing",
+      "source": "CoreWeave via Business Wire",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+    },
+    {
+      "claim": "Hut 8 signed an 18-year, $7.2B triple-net lease with an unnamed frontier-model developer on 200 MW of energized capacity, 3% escalator, about $400M average NOI; expects no equity issuance.",
+      "company": "Hut 8",
+      "date": "2026-12-01",
+      "direction": "supports",
+      "numbers": "About $36M per MW over the base term, roughly $167 per kW-month on average; financing via parent liquidity or project cash flows, terms undisclosed.",
+      "segment": "developer",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    },
+    {
       "claim": "Morgan Stanley and MUFG launched a six-year $4.3B loan secured by GPUs under CoreWeave's Meta contract, held in a separate borrower and expected to rate investment grade; orders exceeded the size.",
       "company": "CoreWeave",
       "date": "2026-11-30",
@@ -374,30 +394,12 @@
       "direction": "supports",
       "segment": "financing",
       "source": "Weekly briefing, 12 Oct (Wells Fargo)"
-    },
-    {
-      "claim": "Project debt backed by Google-supported and investment-grade leases priced at about 6.1–6.2%.",
-      "company": "Hut 8",
-      "date": "2026-09-28",
-      "direction": "supports",
-      "segment": "developer",
-      "source": "TechTimes",
-      "url": "https://www.techtimes.com/articles/328138/20260928/hut-8-closes-two-tier-ai-data-center-finance-stack-jpmorgan-leads-12-bank-revolver.htm"
-    },
-    {
-      "claim": "A facility backed by three-year contracts with weaker customers priced at SOFR + 550 bps and had to widen in syndication.",
-      "company": "CoreWeave",
-      "date": "2026-08-11",
-      "direction": "supports",
-      "segment": "neocloud",
-      "source": "TheEnergyMag",
-      "url": "https://www.theenergymag.com/news/2026-08-11/coreweave-ai-2-6-billion-wider-spread"
     }
   ],
   "order": 1,
   "question": "Does the tenant's credit, not the asset, set what developers and neoclouds pay to borrow?",
   "status": "strengthening",
-  "summary": "Confirmed again this week at the sharpest spread yet: CoreWeave launched a $4.3B six-year loan against Meta-contracted GPUs at about benchmark + 325 bps, expected investment grade and oversubscribed, while its own 2032 notes yield about 16.7%. Earlier, Applied Digital's 18-year IG lease at about $167 per kW-month, $44B of oversubscribed SpaceX chip notes and Google's backstop of TeraWulf's Anthropic leases all priced on the tenant or guarantor, not the asset. Contract-backed IG debt sits near 6-7%, unwrapped GPU debt at 9-11% or more, and parent-level neocloud paper at distress yields. Evidence from July to mid-August was folded into this verdict to keep the ledger at 40 items. Status unchanged: strengthening.",
+  "summary": "Confirmed again: CoreWeave's Meta-backed $4.3B DDTL 4.5 priced at SOFR + 300 (orders above $8B) in the week its stock fell 12% on OpenAI worries, so the loan cleared far inside the parent's own credit (2032 notes near 16.7% a week earlier). Hut 8's 18-year frontier-lab lease and Applied Digital's 18-year IG lease show long-dated landlord paper still prices on the tenant. Contract-backed IG debt sits near 6-7%, unwrapped GPU debt at 9-11% or more, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening.",
   "title": "Tenant credit sets the cost of capital",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

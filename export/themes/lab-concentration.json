@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "WSJ reports OpenAI's annualized revenue was about $50B at end-November, flat since September and nearly 20% below its internal Q4 target, against about $750B of compute commitments; it is struggling to close a $20B round.",
+      "company": "OpenAI",
+      "date": "2026-12-03",
+      "direction": "supports",
+      "numbers": "Management points to ads at $3B annualized; the numbers show the second-largest buyer's growth stalling while its commitments are fixed.",
+      "segment": "financing",
+      "source": "StockAnalysis (citing WSJ)",
+      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    },
+    {
+      "claim": "Two more large deals this week name only 'a frontier AI lab' as tenant: Hut 8's 200 MW, 18-year lease and the Vistra-Diamondback-Helix 486 MW, 15-year PPA.",
+      "company": "Unnamed frontier labs",
+      "date": "2026-12-02",
+      "direction": "supports",
+      "numbers": "Tenant identity is withheld, so concentration on two or three labs cannot be measured from releases.",
+      "segment": "developer",
+      "source": "The Block; Oil & Gas Journal",
+      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    },
+    {
       "claim": "Anthropic reportedly nears a non-binding LOI to anchor GS Group's planned 2.4 GW Donghae campus in Korea, possibly with an equity stake; ground was broken 28 November (single source).",
       "company": "Anthropic / GS Group",
       "date": "2026-11-30",
@@ -228,7 +248,7 @@
   "order": 6,
   "question": "How exposed is the buildout to two labs?",
   "status": "strengthening",
-  "summary": "Exposure keeps rising and is going international: Anthropic is reported near an anchor LOI at GS Group's 2.4 GW Donghae campus in Korea (single source) and is among the five buyers JERA is courting in Japan. Anthropic's IPO ($81.3B plus a $26B placement) gives it more capacity to pay, against about $900.9bn of compute commitments with $70.7bn due within a year, and OpenAI took all 457 MW of TensorWave's AMD build in mid-November. The buildout's credit increasingly leans on one listed lab, and reported 90-day exits in the SpaceX deal show commitments are softer than headlines. Status stays strengthening.",
+  "summary": "Exposure is now showing up as price risk: WSJ reported OpenAI's run-rate stalled at about $50B, roughly 20% below its Q4 target against about $750B of compute commitments, and OpenAI-linked names (CoreWeave, Oracle, Nvidia, SoftBank) sold off. Meanwhile more of the new supply is signed to unnamed frontier labs (Hut 8's 18-year lease, Vistra's 486 MW Midland PPA), and Anthropic, post-IPO, is courted abroad by JERA and GS Group. The buildout's credit leans on two labs whose fortunes are diverging. Status stays strengthening.",
   "title": "Concentration on Anthropic and OpenAI",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

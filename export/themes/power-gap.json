@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "The Midland campus runs islanded at first; the customer connects to ERCOT only after Batch Zero studies and transmission upgrades, with up to 800 MW of grid supply possible from 2029.",
+      "company": "Vistra / Diamondback / Helix",
+      "date": "2026-12-02",
+      "direction": "supports",
+      "numbers": "A frontier lab is paying for 486 MW of on-site gas because the grid cannot serve it before 2029.",
+      "segment": "energy",
+      "source": "Oil & Gas Journal",
+      "url": "https://www.ogj.com/general-interest/companies/news/55422719/diamondback-commits-gas-water-infrastructure-for-west-texas-ai-data-center-project"
+    },
+    {
+      "claim": "Hut 8's CEO said speed to compute is increasingly a competitive differentiator; the new lease rests on about 200 MW of energized, interconnected capacity with completion targeted for Q2 2027.",
+      "company": "Hut 8",
+      "date": "2026-12-01",
+      "direction": "supports",
+      "numbers": "Energized capacity is what won the tenant, consistent with landlords monetizing existing interconnects first.",
+      "segment": "developer",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    },
+    {
       "claim": "Nvidia can reportedly reclaim and reassign GPUs when a neocloud's data center build slips (single source).",
       "company": "Nvidia",
       "date": "2026-11-29",
@@ -168,7 +188,7 @@
   "order": 3,
   "question": "Will chips arrive at sites that have no power in 2027?",
   "status": "strengthening",
-  "summary": "Utility dates are still slipping and the gap is now costing signed deals: Microsoft dropped Nscale's UK flagship over a 2030s grid date, and Galaxy's 830 MW cannot be leased until it energizes in late 2028. Nvidia's reported right to reclaim GPUs from delayed builds means the gap now reallocates chips rather than stranding them. The counterview gained a data point: SpaceX is adding nearly 1 GW from TVA at Colossus 2, and US grid additions surge from about 2028. Status unchanged.",
+  "summary": "Utility dates are still slipping and the gap is shaping deals: a frontier lab took 486 MW of islanded gas at Midland because ERCOT supply comes no earlier than 2029, Hut 8 won an 18-year lease on 200 MW already energized, Microsoft dropped Nscale's UK flagship over a 2030s grid date, and Galaxy's 830 MW waits for late-2028 power. Nvidia's reported right to reclaim GPUs from delayed builds means the gap reallocates chips rather than strands them. The counterview remains: SpaceX is adding nearly 1 GW from TVA, and US grid additions surge from about 2028. Status unchanged.",
   "title": "Power arriving after the chips",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

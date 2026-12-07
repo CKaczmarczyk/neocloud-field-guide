@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "CoreWeave raised its on-demand 8-GPU node prices on 1 December: H100 to $8.07 per GPU-hour from $6.16 and A100 to $4.24 from $2.70; Crusoe's H100 rose to $4.50 from $3.90 (single source).",
+      "company": "CoreWeave / Crusoe",
+      "date": "2026-12-01",
+      "direction": "supports",
+      "numbers": "List prices, not contract renewals; CoreWeave's H100 now sits above AWS on-demand, which says scarcity, not proof of what 2027 roll-offs will fetch.",
+      "segment": "neocloud",
+      "source": "Thunder Compute",
+      "url": "https://www.thundercompute.com/blog/neoclouds-the-new-gpu-clouds-changing-ai-infrastructure"
+    },
+    {
       "claim": "$44B of senior and subordinated notes priced against Vera Rubin equipment leased to SpaceX, upsized on demand.",
       "company": "SpaceX / Apollo / Goldman",
       "date": "2026-11-20",
@@ -140,7 +150,7 @@
   "order": 2,
   "question": "What do GPUs earn once their first contract ends, and does that justify six-year depreciation?",
   "status": "mixed",
-  "summary": "Older chips are still holding value on management's telling: Crusoe says A100 and H100 rents exceed launch levels, and SpaceX says new compute pays back in under a year. But these are statements, not renewal data, and only a small part of fleets has come up for renewal; the test comes when 2027-28 supply is online and the first big block of contracts rolls off. SpaceX's Apollo lease runs about 5 to 5.25 years with Apollo owning the chips, a structure worth watching once its residual terms are known. Status unchanged.",
+  "summary": "Older chips are holding value on both management's telling and list prices: Crusoe says A100 and H100 rents exceed launch levels, and on 1 December CoreWeave raised its A100 node price about 57% and its H100 about 31% (single source). But these are statements and list prices, not renewal data, and only a small part of fleets has come up for renewal; the test comes when about 130k CoreWeave GPUs roll off in 2027 and 2028 supply arrives. SpaceX's Apollo lease (about 5-year schedules, nominal buyout) leaves residual risk with SpaceX. Status unchanged: mixed.",
   "title": "What chips earn after their first contract",
-  "updated": "2026-11-23"
+  "updated": "2026-12-07"
 }

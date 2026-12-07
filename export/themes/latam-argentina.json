@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Corporate and provincial external bond issuance, averaging about $1.3B a month since October 2025, fell to zero in November as country risk rose almost 200 bps to 977; the government is lining up a $5B China swap draw and a $4B IDB loan for 2027 maturities.",
+      "company": "Argentina (sovereign)",
+      "date": "2026-12-06",
+      "direction": "against",
+      "numbers": "The writer argues the external accounts are strong (about $28B trade surplus) and that the Argentina LNG FID lifts committed RIGI investment for 2027 to $14.6B from $7.6B; the market prices 2028 political risk.",
+      "segment": "policy",
+      "source": "La Nacion (opinion, Marcos Buscaglia)",
+      "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "claim": "YPF's CEO confirmed YPF is negotiating to host a mega data center on surplus Vaca Muerta gas. The Super RIGI (US$1B minimum, 15% income tax, FX freedom by year 3, 30-year stability) passed Diputados; the Senate draft requires electro-intensive projects to bring their own generation and 20% local content.",
+      "company": "YPF / Super RIGI",
+      "date": "2026-12-02",
+      "direction": "supports",
+      "numbers": "No counterparty, size or financing named; the bill still needs the Senate and a return to Diputados.",
+      "segment": "policy",
+      "source": "La Nacion",
+      "url": "https://www.lanacion.com.ar/economia/confirmo-el-ceo-de-ypf-que-negocia-la-llegada-de-datacenters-a-la-argentina-nid02122026/"
+    },
+    {
       "claim": "Argentine dollar bonds rose 1.4-2% on 30 November, bringing JP Morgan's spread to about 900 bps, down from 1,070 on 20 November.",
       "company": "Argentina (sovereign)",
       "date": "2026-11-30",
@@ -187,7 +207,7 @@
   "order": 8,
   "question": "Is Argentina, or Latin America, becoming investable for AI compute?",
   "status": "weakening",
-  "summary": "Still weakening, though the spread eased late in the month: country risk was about 900 bps on 30 November after peaking at 1,070 on 20 November (about 400 in July), and November bond losses reflected doubts about 2027 debt payments and FX pressure. Competition for the same tenants is rising as JERA in Japan and GS Group in Korea court Anthropic and hyperscalers for gas or surplus-power sites with far lower country risk. Local pull persists (Pampa AI on 800 MW of Vaca Muerta-linked capacity, provincial stranded-gas pitches), but Stargate Argentina remains a letter of intent and the Super RIGI still awaits the Senate. EXIM, DFC and an Argentina LNG FID remain the offsets to watch. Status unchanged.",
+  "summary": "Still weakening on cost of capital, with the first policy offsets now visible. External issuance by Argentine companies and provinces stopped in November as country risk rose to about 977 bps (from about 400 in July), and the 2028 forward rate implies the market is pricing the 2027 election. On the other side, the Super RIGI is in extraordinary sessions with a Senate draft that requires data centers to self-supply power (which fits Kona), YPF says it is negotiating a Vaca Muerta mega data center, and the Argentina LNG FID roughly doubles committed RIGI investment for 2027. Stargate Argentina remains a letter of intent, and JERA and GS Group compete for the same tenants at far lower country risk. Status unchanged: weakening.",
   "title": "Argentina and Latin America",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }
