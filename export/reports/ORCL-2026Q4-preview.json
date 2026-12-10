@@ -1,0 +1,472 @@
+{
+  "brief": [
+    "Verdict ahead of the print: Oracle reports fiscal 2Q27 (quarter to 30 November; filed as calendar 2026Q4) on Monday 14 December after the close, call 5:00 p.m. ET. Guide: revenue +30-34% (about $20.9-21.5bn), cloud +65-71%, non-GAAP EPS $1.85-1.93; consensus about $21.3bn and $1.89. The beat or miss matters less than funding, OpenAI exposure and capex.",
+    "Credit set-up: 5-year CDS a record 384.87bp and 2031s at 8.47% on 4 December after WSJ reported OpenAI's run rate flat at about $50bn. Oracle used its entire $20bn FY27-FY30 capital-markets budget on 2 November at spreads of 240-335bp. Equity at $97.18 (8 December), about 11x forward earnings, options implying a 16.8% move.",
+    "Kona read-through: the biggest buyer of third-party AI capacity is now paying high-yield-like rates, and its lessors' credit rests on one lab. Kona should not treat an Oracle- or OpenAI-linked offtake as investment-grade credit without prepayment or collateral, and should keep contracts short enough to re-let to another tenant."
+  ],
+  "changes": [
+    "Funding plan set and spent: Investor Day (28 October 8-K) capped new capital-markets funding at $20bn for FY27-FY30 ($10bn equity, $10bn gross debt, excluding refinancing), on top of the $20bn ATM in 1Q. Oracle priced the full $20bn on 2 November: 86.2mn shares at $116 and $10bn of notes at 7.00-8.65% coupons, spreads 240-335bp, 2-2.5 times February's 95-170bp on matching maturities.",
+    "On 20 November Oracle said it had secured all funding needed for the OpenAI contract and that vendor financing outlined at Investor Day is in place; it called contrary media reports wrong in advance.",
+    "Microsoft is winding down an older-generation GPU rental with Oracle after declining to renew (Bloomberg, 6 November); size not disclosed.",
+    "WSJ (3 December): OpenAI ended November at about a $50bn revenue run rate, flat over two months and nearly 20% below its internal 4Q target, against about $750bn of compute commitments through 2030. Oracle fell 9.5% on 4 December to $97.50; CDS hit a record 384.87bp and the 2031 bond yield 8.47%.",
+    "Stock at $97.18 (8 December close), down about 50% year to date and 61% from its $250.25 52-week high; targets cut by Citi ($330 to $270), Cantor ($284 to $207) and RBC ($165 to $100)."
+  ],
+  "checks": "Built before results on 9 December 2026; no knowledge base (web-retrieved documents only). Independent check by a fresh subagent given only the draft and sources: all figures confirmed against sources. Filing figures from SEC: capex ($28.5bn 1Q FY27; 2Q FY26 $12.0bn derived from YTD XBRL) and RPO ($664bn/$638bn/$523bn) from data.sec.gov XBRL; debt $129.5bn and cash $31.3bn from FY26 10-K balance sheet; Investor Day plan from 8-K Ex. 99.1; 1Q and 2Q FY26 figures from Oracle releases; November notes and equity from Oracle pricing release and term sheet. Derived numbers recomputed in Python (guide ranges, EPS -16.4%, weighted coupon 7.77%, YTD -50.1%, OpenAI 45.2% of RPO, 8.8x FY28 EPS). Fixes after check: revenue growth stated once as +32.8%; spread change stated as 2-2.5x; extra interest attributed. Market prices dated 4-8 December. Single source and marked: 31 August debt $125.3bn, leases not yet commenced $288bn, prepayments $11.4bn (third-party read of 10-Q); OpenAI about $300bn of RPO (press); RBC $90-95bn capex watch (TipRanks). Investor Day 8-K filing date taken from the exhibit's release date. No PDFs: previews are a consensus card only, as with prior previews.",
+  "consensus_thesis": "Investors who still own Oracle are paying about 9x FY28 earnings for a $664bn backlog that converts into OCI revenue on schedule, betting the Investor Day plan (no more than $20bn of new capital-markets money through FY30, already raised on 2 November; positive FCF in 2H FY28; at least $30bn of FCF in FY29) holds, while the credit market prices Oracle near high yield (S&P BBB-, CDS a record 384.87bp on 4 December) on concentration in OpenAI, which is about 45% of RPO.",
+  "date": "2026-12-09",
+  "headline": "Fiscal 2Q27 (quarter to 30 November, results 14 December after the close) is a credit event as much as an earnings print: the market wants proof that OCI revenue, cash capex and new contracts outside OpenAI still fit the Investor Day funding plan, after OpenAI's reported revenue stall pushed Oracle's 5-year CDS to a record 385bp and the 2031s to 8.47%.",
+  "kind": "preview",
+  "kona": "Oracle is the clearest test of whether a lab-dependent buyer can keep funding long leases: it is now borrowing at 7-8.65% with CDS near high-yield levels, and roughly 45% of its backlog is one customer whose revenue growth has stalled. For Kona, a tenant or offtaker whose credit traces back to Oracle or OpenAI should be priced as sub-investment-grade, with prepayments, letters of credit or step-in rights, and contract terms no longer than the tenant's own customer contracts. If the call shows non-OpenAI RPO growing and prepayments funding capex, the read-across eases; if Oracle leans harder on vendor financing, expect developers' project lenders to demand more equity and tighter tenant terms, which raises Kona's own cost of debt.",
+  "kpis": [
+    {
+      "consensus": "$21.32bn (TipRanks); about $21.3bn (IG/LSEG, 2 Dec); $21.3-21.8bn range (FinanceFeeds)",
+      "current": "",
+      "metric": "Total revenue",
+      "note": "Guide +30-34% = about $20.9-21.5bn by our arithmetic",
+      "prior": "$19.3bn (1Q FY27); $16.06bn (2Q FY26)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Cloud revenue (IaaS + SaaS)",
+      "note": "Guide +65-71% USD = about $13.2-13.6bn",
+      "prior": "$11.6bn, +62% (1Q FY27); $7.98bn (2Q FY26)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "OCI (IaaS) revenue",
+      "note": "Management expects OCI growth to keep accelerating through FY27 (1Q call)",
+      "prior": "$7.4bn, +121% (1Q FY27); $4.08bn, +68% (2Q FY26)"
+    },
+    {
+      "consensus": "$1.89 (TipRanks); $1.89-1.93 (MarketBeat via FinanceFeeds)",
+      "current": "",
+      "metric": "Non-GAAP EPS",
+      "note": "Guide $1.85-1.93 USD; IG $1.53 and Barchart $1.56 appear to be GAAP",
+      "prior": "$1.92 (1Q FY27); $2.26 (2Q FY26, incl. Ampere gain)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "RPO",
+      "note": "About 13% due in 12 months; OpenAI about $300bn (about 45%), press estimate",
+      "prior": "$664bn (31 Aug); $638bn (31 May); $523bn (30 Nov 2025)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Capex",
+      "note": "FY27 guide $90-95bn; net cash capex no more than $70bn; 'not linear'",
+      "prior": "$28.5bn (1Q FY27); $12.0bn (2Q FY26)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Operating cash flow",
+      "note": "Prepayment share is the test of the 'customer-funded' claim",
+      "prior": "$23.1bn (1Q FY27, incl. $11.4bn customer prepayments)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Free cash flow",
+      "note": "BofA: FCF pressure near peak",
+      "prior": "-$5bn (1Q FY27)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Total debt",
+      "note": "Plus $10bn notes settled 4 November",
+      "prior": "$129.5bn (31 May, 10-K); about $125.3bn (31 Aug, third-party read of 10-Q)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Leases not yet commenced",
+      "note": "15-19 year data center leases starting 2Q FY27 to FY29",
+      "prior": "About $288bn (31 Aug, third-party read of 10-Q, single source)"
+    },
+    {
+      "consensus": "n.a.",
+      "current": "",
+      "metric": "Diluted shares",
+      "note": "Plus 86.2mn shares issued 2 November",
+      "prior": "3.00bn (1Q FY27)"
+    }
+  ],
+  "monitor": [
+    "OCI revenue growth and cloud growth against the 65-71% guide; RPO against $664bn and how much new RPO is outside OpenAI.",
+    "Quarterly capex and net cash capex against the $90-95bn / $70bn FY27 guide; FCF, customer prepayments and vendor financing used.",
+    "Any change to the FY27 ($90bn, $8.10), FY30 ($225bn) or FCF (2H FY28, FY29 $30bn+) targets; leases not yet commenced and guarantees in the 10-Q."
+  ],
+  "name": "Oracle",
+  "pdf_brief": "",
+  "pdf_report": "",
+  "period": "2026Q4",
+  "questions": [
+    {
+      "question": "On 2 November you priced $10bn of notes at 7.0-8.65%, spreads of 240-335bp against 95-170bp in February, and that used the whole $20bn capital-markets budget through FY30. With CDS at a record 385bp, what is the marginal cost of the vendor financing and customer-funded hardware that must now fill the gap, how much of the $70bn FY27 net cash capex is already covered by committed facilities, and will you commit to holding investment-grade ratings if that cost keeps rising? Follow-up: if one agency moves to junk, do any leases, guarantees or vendor facilities have rating triggers?",
+      "style": "credit",
+      "why": "Tests pillar P3 (funding plan holds). Oracle is now funded at the margin by off-balance-sheet sources whose cost and triggers are not disclosed."
+    },
+    {
+      "question": "Press puts OpenAI at about $300bn of your $664bn RPO, and WSJ reports its run rate stalled at about $50bn against about $750bn of compute commitments. What share of RPO and of leases not yet commenced is tied to OpenAI, what prepayment, collateral or termination protection do those contracts carry, and how much has OpenAI prepaid to date? Follow-up: if OpenAI defers capacity, are your lease obligations to landlords matched in timing and term?",
+      "style": "credit",
+      "why": "Tests P4 (counterparty risk is manageable). Oracle signs 15-19 year leases against shorter customer contracts; a mismatch is the core credit risk."
+    },
+    {
+      "question": "RPO rose $26bn last quarter and you said most of it came through prepayments or customer-provided hardware that will not hit revenue or capex until FY28. What did RPO do this quarter, how much of the increase came from customers other than OpenAI, and what is the gross margin on bring-your-own-hardware contracts versus Oracle-owned capacity?",
+      "style": "equity",
+      "why": "Tests P1 (backlog converts and diversifies). Revenue quality and margin differ sharply between the two contract types."
+    },
+    {
+      "question": "OCI grew 121% last quarter and you expect acceleration. How many MW and GPUs came online in 2Q against 850MW in 1Q, what was capex versus the $90-95bn FY27 guide, and are Abilene and Shackelford billing on schedule? Follow-up: has the Microsoft wind-down freed older-generation capacity, and at what price is it being re-let?",
+      "style": "equity",
+      "why": "Tests P2 (capacity converts to revenue on schedule) and the residual value of older GPUs."
+    },
+    {
+      "question": "Your 10-Q showed about $288bn of leases not yet commenced. What is the figure at 30 November, how much commences in the next 12 months, and how much is guaranteed or backstopped by Oracle for developers' project debt?",
+      "style": "credit",
+      "why": "Lease commitments are debt-like and larger than reported debt; this is what developer landlords' lenders rely on."
+    },
+    {
+      "question": "You reaffirmed $8.10 of FY27 EPS and FY30 operating margin of 40%+. With the November notes costing about $777mn a year in interest, about $238mn more than February's coupons would have (FourWeekMBA arithmetic) and depreciation ramping, what operating margin did AI infrastructure earn this quarter, and what useful life are you using for GPUs?",
+      "style": "equity",
+      "why": "Tests P5 (margins hold at scale); EPS guidance credibility after the Microsoft non-renewal."
+    }
+  ],
+  "risks": [
+    "Counterparty concentration: OpenAI about 45% of RPO (press estimate) with reported revenue stall; any deferral hits Oracle's lease-backed build.",
+    "Funding: capital-markets budget fully used on 2 November; reliance on vendor financing and prepayments with undisclosed cost; S&P BBB- one notch above junk, Moody's Baa2 negative.",
+    "Duration mismatch: 15-19 year leases (about $288bn not yet commenced, single source) against shorter customer contracts.",
+    "GPU residual value: Microsoft non-renewal on older-generation Nvidia capacity.",
+    "Margin: gross margin step-down from AI infrastructure; rising interest and depreciation."
+  ],
+  "sections": [
+    {
+      "body": "Financing/buyer mode. Oracle leases large data center campuses (mostly for OpenAI) on 15-19 year terms and rents GPU capacity as OCI under shorter contracts, funded by operating cash flow, debt ($129.5bn at 31 May), equity ($20bn ATM in 1Q, $10bn on 2 November), customer prepayments and vendor financing. OCI was $7.4bn of $19.3bn 1Q FY27 revenue. Software license and support still generate most of the profit. Period note: fiscal 2Q FY27 (quarter to 30 November 2026) is filed here as calendar 2026Q4.",
+      "title": "Business model"
+    },
+    {
+      "table": {
+        "head": [
+          "Metric",
+          "Consensus or estimate",
+          "Source, date",
+          "Prior / guide"
+        ],
+        "rows": [
+          [
+            "2Q revenue",
+            "$21.32bn (+32%); about $21.3bn",
+            "TipRanks, 9 Dec; IG/LSEG, 2 Dec",
+            "Guide +30-34%; 2Q FY26 $16.06bn"
+          ],
+          [
+            "2Q non-GAAP EPS",
+            "$1.89 (-16.4%)",
+            "TipRanks, 9 Dec; MarketBeat about $1.89-1.93",
+            "Guide $1.85-1.93; 2Q FY26 $2.26"
+          ],
+          [
+            "2Q cloud growth",
+            "n.a.",
+            "",
+            "Guide +65-71% USD"
+          ],
+          [
+            "FY27 revenue / EPS",
+            "+34% / $7.92",
+            "BofA note via Investing.com, 7 Dec; CoinCodex 8 Dec",
+            "Guide at least $90bn / $8.10"
+          ],
+          [
+            "FY27 capex",
+            "n.a. (RBC watching $90-95bn, single source)",
+            "TipRanks, 9 Dec",
+            "Guide $90-95bn; net cash no more than $70bn"
+          ],
+          [
+            "FY28 EPS",
+            "$11.06",
+            "TIKR, 9 Dec",
+            "FY30 target $21+"
+          ],
+          [
+            "Share price",
+            "$97.18 close 8 Dec; 52-week low $92.27 (7 Dec)",
+            "FinanceFeeds/StockAnalysis; CoinCodex",
+            "52-week high $250.25"
+          ],
+          [
+            "Options-implied move",
+            "about 16.8%",
+            "TipRanks, 9 Dec",
+            "Last four moves averaged 7.6%"
+          ],
+          [
+            "5-year CDS",
+            "384.87bp record (4 Dec)",
+            "Markit via Reuters (KotakNeo)",
+            "S&P GMI measure 356bp record 25 Nov"
+          ],
+          [
+            "Bonds",
+            "2031s 8.47%, 2036s 8.91%, 2050s 8.73% (4 Dec)",
+            "Tradeweb via Reuters",
+            "Nov notes priced 7.06-8.67% yield"
+          ],
+          [
+            "Ratings",
+            "S&P BBB- stable; Moody's Baa2 negative; Fitch BBB stable",
+            "Nov notes term sheet via FourWeekMBA",
+            ""
+          ]
+        ]
+      },
+      "title": "Consensus numbers"
+    },
+    {
+      "table": {
+        "head": [
+          "Pillar",
+          "Market assumes",
+          "Test this quarter (bar)",
+          "Held by"
+        ],
+        "rows": [
+          [
+            "P1 Backlog converts and diversifies",
+            "$664bn RPO is real and growing beyond OpenAI",
+            "RPO vs $664bn; non-OpenAI share; new contracts",
+            "RBC, BofA vs bears on OpenAI"
+          ],
+          [
+            "P2 Capacity bills on schedule",
+            "OCI growth accelerates as Abilene and Shackelford deliver",
+            "Cloud +65-71%; OCI growth vs 121%",
+            "Company; BofA"
+          ],
+          [
+            "P3 Funding plan holds",
+            "No more capital-markets money needed; FCF positive 2H FY28",
+            "Capex vs $90-95bn; net cash capex; prepayments; FCF",
+            "Company, RBC (funding 'less of a concern') vs credit market"
+          ],
+          [
+            "P4 OpenAI risk is manageable",
+            "OpenAI pays and takes capacity on time",
+            "Any change to OpenAI timing, prepayment or terms",
+            "Bulls vs CDS market, WSJ report"
+          ],
+          [
+            "P5 EPS guide holds",
+            "$8.10 FY27 EPS and margins hold despite interest and depreciation",
+            "2Q EPS vs $1.85-1.93; FY27 guide reaffirmed",
+            "RBC, Citi"
+          ]
+        ]
+      },
+      "title": "Thesis pillars"
+    },
+    {
+      "table": {
+        "head": [
+          "Bull",
+          "Bear"
+        ],
+        "rows": [
+          [
+            "Funding solved: $20bn priced, OpenAI contract 'fully funded' (company)",
+            "Funding at 7-8.65% coupons; CDS a record 385bp; one notch above junk at S&P"
+          ],
+          [
+            "OCI +121% and accelerating; 300,000+ GPUs delivered since end of 4Q (1Q release)",
+            "OpenAI run rate stalled at about $50bn (WSJ); about 45% of RPO"
+          ],
+          [
+            "About 11x forward earnings vs 21x five-year average (TIKR)",
+            "Microsoft not renewing older GPU rental; residual value risk"
+          ],
+          [
+            "BofA: FCF pressure near peak; software growth improving",
+            "Citi, Cantor, RBC cut targets on financing costs and multiples"
+          ]
+        ]
+      },
+      "title": "Bull and bear"
+    },
+    {
+      "body": "(a) Can Oracle fund $90-95bn of FY27 capex without returning to the bond market, and at what cost? (b) How exposed is the backlog, and the lease book behind it, to an OpenAI slowdown? (c) Is new RPO coming from customers other than OpenAI, and on what terms? (d) Does the Microsoft non-renewal signal shorter useful lives for GPU capacity?",
+      "title": "Live debates"
+    },
+    {
+      "body": "Quarterly EPS consensus: $1.89 (TipRanks, MarketBeat, non-GAAP) vs $1.53 (IG) and $1.56 (Barchart), which look like GAAP. Price targets range from $100 (RBC) to $270 (Citi); Street average $233-241 (TipRanks, LSEG). CDS record 384.87bp (Markit) vs 356bp (S&P GMI measure). Single-source: leases not yet commenced $288bn and 31 August debt $125.3bn (third-party reads of the 10-Q); RBC watching $90-95bn capex (TipRanks only); OpenAI contract about $300bn (press).",
+      "title": "Where sources disagree"
+    },
+    {
+      "table": {
+        "head": [
+          "Item",
+          "Figure",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Debt at 31 May 2026",
+            "$129.5bn ($7.2bn current, $122.3bn non-current)",
+            "FY26 10-K"
+          ],
+          [
+            "Cash at 31 May 2026",
+            "$31.3bn",
+            "FY26 10-K"
+          ],
+          [
+            "1Q FY27 capex / OCF / FCF",
+            "$28.5bn / $23.1bn / -$5bn",
+            "10-Q XBRL; 1Q release"
+          ],
+          [
+            "1Q customer prepayments in OCF",
+            "$11.4bn",
+            "Third-party read of 10-Q"
+          ],
+          [
+            "1Q ATM equity",
+            "$20bn",
+            "1Q release"
+          ],
+          [
+            "2 Nov equity",
+            "86.2mn shares at $116, net about $9.9bn",
+            "Oracle pricing release"
+          ],
+          [
+            "2 Nov notes",
+            "$10bn: 2029 7.00%, 2031 7.45%, 2033 7.85%, 2037 8.00%, 2046 8.65%; weighted coupon about 7.77%",
+            "Oracle pricing release; term sheet"
+          ],
+          [
+            "Capital-markets cap FY27-FY30",
+            "$20bn, now fully used (excludes refinancing)",
+            "Investor Day 8-K, 28 Oct"
+          ],
+          [
+            "Targets",
+            "FCF positive 2H FY28; FY29 FCF $30bn+; net debt/EBITDA below 3.5x in FY29",
+            "Investor Day 8-K"
+          ]
+        ]
+      },
+      "title": "Funding and balance sheet"
+    },
+    {
+      "body": "See questions: marginal cost and triggers of vendor financing; OpenAI share of RPO and leases, prepayments and termination protection; RPO growth outside OpenAI and BYOH margins; MW online vs capex and the Microsoft capacity; leases not yet commenced and guarantees; AI infrastructure operating margin and GPU useful life.",
+      "title": "Questions for the call"
+    },
+    {
+      "body": "Carried from the 1Q FY27 call (10 September). Funding-focused analyst chosen: Brad Zelnick (Deutsche Bank), who pressed on capex peak and FCF timing (answer partial). Also tracking Mark Moerdler (Bernstein) on prepaid/BYOH RPO, Raimo Lenschow (Barclays) on pricing and margins, and Siti Panigrahi (Mizuho) on site timing.",
+      "title": "Trevor's watch-list"
+    }
+  ],
+  "segment": "financing",
+  "sources": [
+    {
+      "title": "Oracle 1Q FY27 earnings release (10 Sep 2026)",
+      "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/"
+    },
+    {
+      "title": "Oracle 2Q FY26 earnings release",
+      "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx"
+    },
+    {
+      "title": "Oracle Investor Day 2026, 8-K Ex. 99.1 (28 Oct 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526435853/d75538dex991.htm"
+    },
+    {
+      "title": "Oracle pricing of $20bn common stock and senior notes (2 Nov 2026)",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261102sf87485/oracle-announces-pricing-of-20-billion-of-common-stock-and-senior-notes"
+    },
+    {
+      "title": "SEC XBRL: Oracle capex (PaymentsToAcquirePropertyPlantAndEquipment)",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "title": "SEC XBRL: Oracle RPO",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json"
+    },
+    {
+      "title": "Oracle FY26 10-K balance sheet (R2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R2.htm"
+    },
+    {
+      "title": "Oracle 1Q FY27 call transcript (Webull)",
+      "url": "https://www.webull.com/news/15560106410763264"
+    },
+    {
+      "title": "Oracle prices $10bn of bonds at spreads up to 335bp (FourWeekMBA)",
+      "url": "https://fourweekmba.com/ai-oracle-prices-10b-of-bonds-at-spreads-up-to-175bp-over-feb/"
+    },
+    {
+      "title": "Oracle says OpenAI contract fully funded (TNW, 21 Nov)",
+      "url": "https://thenextweb.com/news/oracle-openai-contract-fully-funded-20bn-raise"
+    },
+    {
+      "title": "Microsoft winding down Oracle AI cloud rental (Bloomberg Gov, 6 Nov)",
+      "url": "https://news.bgov.com/artificial-intelligence/microsoft-winding-down-oracle-deal-to-rent-ai-cloud-capacity-2"
+    },
+    {
+      "title": "OpenAI run rate stalls at $50bn (WSJ via Dealroom, 4 Dec)",
+      "url": "https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4"
+    },
+    {
+      "title": "Oracle CDS record 384.87bp, 2031 yield 8.47% (KotakNeo, 5 Dec)",
+      "url": "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/"
+    },
+    {
+      "title": "Oracle worst year since 2001 (StockAnalysis, 4 Dec)",
+      "url": "https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/"
+    },
+    {
+      "title": "Oracle 52-week low, date confirmed (CoinCodex, 8 Dec)",
+      "url": "https://coincodex.com/article/96635/oracle-stock-hits-52-week-low-as-firm-confirms-fiscal-q2-earnings-date"
+    },
+    {
+      "title": "Traders expect 16%+ move (TipRanks, 9 Dec)",
+      "url": "https://www.tipranks.com/news/oracle-price-forecast-traders-expect-a-16-move-in-orcl-stock-after-q2-earnings"
+    },
+    {
+      "title": "Oracle results preview (IG, 2 Dec)",
+      "url": "https://www.ig.com/uk/news-and-trade-ideas/oracle-results-preview--can-explosive-ai-cloud-growth-justify-the-huge-investment-bill-261202"
+    },
+    {
+      "title": "BofA reiterates Buy ahead of Q2 (Investing.com, 7 Dec)",
+      "url": "https://www.investing.com/news/analyst-ratings/oracle-stock-buy-rating-reiterated-by-bofa-ahead-of-q2-results-93CH-5070452"
+    },
+    {
+      "title": "Oracle $97.18 five days to Q2 (FinanceFeeds, 9 Dec)",
+      "url": "https://financefeeds.com/oracle-orcl-stock-97-wednesday-fed-decision-five-days-before-q2-results-bull-108-bear-88/"
+    },
+    {
+      "title": "RBC cuts Oracle target to $100 (TIKR, 9 Dec)",
+      "url": "https://www.tikr.com/blog/rbc-just-cut-its-oracle-target-from-165-to-100-is-the-bad-news-priced-in"
+    },
+    {
+      "title": "Oracle 1Q FY27 10-Q analysis (sec-api, 8 Oct)",
+      "url": "https://sec-api.io/insights/oracle-corporation-orcl-financial-and-ratio-analysis-q1-fy2027-filings-cloud-backlog-debt-and-capital-spending-scenarios-to-fy2030"
+    }
+  ],
+  "ticker": "ORCL",
+  "verdict": "Preview",
+  "versus": "Pre-results. Guide: revenue growth 30-34% (about $20.9-21.5bn on 2Q FY26's $16.06bn), cloud growth 65-71% in USD, non-GAAP EPS $1.85-1.93. Consensus about $21.3bn revenue (+32.8% on $16.06bn) and $1.89 non-GAAP EPS (TipRanks; MarketBeat about $1.89-1.93). FY27 guide at least $90bn revenue and $8.10 EPS; consensus FY27 EPS $7.92. FY27 capex guide $90-95bn, net cash capex no more than $70bn (1Q call).",
+  "watch": [
+    "Brad Zelnick (Deutsche Bank): chosen by Trevor as the funding-focused analyst; asked in 1Q about capex peak and timing of positive FCF (answer: partial, no FCF timeline on the call, timeline came at Investor Day).",
+    "Mark Moerdler (Bernstein): drivers of prepaid and bring-your-own-hardware RPO; watch for follow-up on non-OpenAI RPO.",
+    "Raimo Lenschow (Barclays): component pricing and gross margin framework; watch for GPU pricing and residual value.",
+    "Siti Panigrahi (Mizuho): data center timing (New Mexico, Wisconsin) against RPO; watch for MW online.",
+    "Topics to log post-call: funding and cost of debt; OpenAI concentration; Microsoft non-renewal; capex vs guide; RPO mix."
+  ]
+}
