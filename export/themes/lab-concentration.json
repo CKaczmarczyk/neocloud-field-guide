@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Nscale paused the Monarch campus meant to host up to $45B of Anthropic compute (about a third of the initial 1.38 GW) until financing closes, expected Q1 2027.",
+      "company": "Nscale",
+      "date": "2026-12-09",
+      "direction": "supports",
+      "numbers": "A single lab commitment now sets the timing of an entire campus; delivery risk sits with Anthropic's capacity plan.",
+      "segment": "neocloud",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "claim": "Some of the 20-plus banks in Oracle's $18B New Mexico construction loan are trying to sell their pieces; Citi, RBC and Cantor cut targets 7-8 December.",
+      "company": "Oracle / OpenAI",
+      "date": "2026-12-07",
+      "direction": "supports",
+      "numbers": "S&P estimated OpenAI at about half of Oracle's backlog; lenders are trimming exposure to the OpenAI-linked chain before Oracle's 14 December results.",
+      "segment": "financing",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/banks-want-18-billion-oracle-152109620.html"
+    },
+    {
       "claim": "WSJ reports OpenAI's annualized revenue was about $50B at end-November, flat since September and nearly 20% below its internal Q4 target, against about $750B of compute commitments; it is struggling to close a $20B round.",
       "company": "OpenAI",
       "date": "2026-12-03",
@@ -248,7 +268,7 @@
   "order": 6,
   "question": "How exposed is the buildout to two labs?",
   "status": "strengthening",
-  "summary": "Exposure is now showing up as price risk: WSJ reported OpenAI's run-rate stalled at about $50B, roughly 20% below its Q4 target against about $750B of compute commitments, and OpenAI-linked names (CoreWeave, Oracle, Nvidia, SoftBank) sold off. Meanwhile more of the new supply is signed to unnamed frontier labs (Hut 8's 18-year lease, Vistra's 486 MW Midland PPA), and Anthropic, post-IPO, is courted abroad by JERA and GS Group. The buildout's credit leans on two labs whose fortunes are diverging. Status stays strengthening.",
+  "summary": "Strengthening. Concentration is now visible in construction schedules as well as prices: Nscale's Monarch campus, sized around up to $45B of Anthropic compute, stopped work until financing closes, and banks are trying to sell pieces of Oracle's $18B New Mexico loan while OpenAI is about half of Oracle's backlog. Earlier evidence still holds: OpenAI's run-rate stalled about 20% below target against about $750B of commitments, and more new supply is signed to unnamed frontier labs. The buildout's credit leans on two labs whose fortunes are diverging. Status unchanged.",
   "title": "Concentration on Anthropic and OpenAI",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

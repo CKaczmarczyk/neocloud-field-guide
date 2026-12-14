@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "Nvidia's 10-Q adds risk language that neocloud partners have had difficulty securing land and power and finishing data centers on schedule, which could leave planned capacity delayed or unavailable.",
+      "company": "Nvidia",
+      "date": "2026-12-09",
+      "direction": "supports",
+      "numbers": "The chip supplier itself now flags power and site delays as a reason its $32B of neocloud commitments may not take effect.",
+      "segment": "financing",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-nvidias-10-q-adds-7-warnings-on-neocloud-funding-and-power/"
+    },
+    {
       "claim": "The Midland campus runs islanded at first; the customer connects to ERCOT only after Batch Zero studies and transmission upgrades, with up to 800 MW of grid supply possible from 2029.",
       "company": "Vistra / Diamondback / Helix",
       "date": "2026-12-02",
@@ -190,5 +200,5 @@
   "status": "strengthening",
   "summary": "Utility dates are still slipping and the gap is shaping deals: a frontier lab took 486 MW of islanded gas at Midland because ERCOT supply comes no earlier than 2029, Hut 8 won an 18-year lease on 200 MW already energized, Microsoft dropped Nscale's UK flagship over a 2030s grid date, and Galaxy's 830 MW waits for late-2028 power. Nvidia's reported right to reclaim GPUs from delayed builds means the gap reallocates chips rather than strands them. The counterview remains: SpaceX is adding nearly 1 GW from TVA, and US grid additions surge from about 2028. Status unchanged.",
   "title": "Power arriving after the chips",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

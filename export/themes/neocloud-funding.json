@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Nasdaq removes CoreWeave from the Nasdaq-100 effective 21 December; Nebius stays.",
+      "company": "CoreWeave",
+      "date": "2026-12-11",
+      "direction": "against",
+      "numbers": "Closed at $40.75 on 11 December, about 63% below its first-day index close, with about $46.9B of debt at end-September. Index funds must sell even as the company says 2027 backlog funding is covered.",
+      "segment": "neocloud",
+      "source": "Invezz",
+      "url": "https://invezz.com/news/2026/12/14/why-coreweave-kicked-out-nasdaq-100/"
+    },
+    {
+      "claim": "Nscale began a managed ramp-down at its Monarch campus in West Virginia; financing now expected Q1 2027 and the IPO slips to 2027.",
+      "company": "Nscale",
+      "date": "2026-12-09",
+      "direction": "against",
+      "numbers": "An Anthropic commitment of up to $45B was not enough to close project financing without an Nvidia guarantee, which is not finalized.",
+      "segment": "neocloud",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "claim": "10-Q shows neocloud cloud-service commitments cut from $36B to $32B, mostly not yet effective and conditional on partners securing financing; adds warnings on delayed capital raising and on securing land and power.",
+      "company": "Nvidia",
+      "date": "2026-12-09",
+      "direction": "against",
+      "numbers": "$3.5B of land, power and shell guarantees; no guarantee payments made yet. Figures from a secondary reading of the filing.",
+      "segment": "financing",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-nvidias-10-q-adds-7-warnings-on-neocloud-funding-and-power/"
+    },
+    {
       "claim": "CoreWeave sold $3B of stock and pre-funded warrants to Jane Street at $60 plus 50M warrants struck at $95, took about $650M via its ATM in Q4 and expects a $1.5B+ prepayment; says parent capital for its backlog is now covered through 2027.",
       "company": "CoreWeave",
       "date": "2026-12-07",
@@ -365,42 +395,12 @@
       "segment": "neocloud",
       "source": "SpaceX Q2 2026 release and call; FT via InvestingLive (6 Oct 2026)",
       "url": "https://investinglive.com/stocks/spacex-seeks-40-billion-in-debt-led-by-apollo-to-fund-nvidia-chip-order-ft-says/"
-    },
-    {
-      "claim": "Meta's non-cancelable commitments, mostly third-party cloud capacity plus servers, network and energy service agreements, jumped again. Hyperscaler take-or-pay contracts are what neocloud lenders rely on.",
-      "company": "Meta Platforms",
-      "date": "2026-10-22",
-      "direction": "supports",
-      "numbers": "$454.52bn at 30 Sep 2026 vs $349.31bn at 30 Jun and $131.05bn at YE25; due in 2027 $121.41bn (was $81.65bn).",
-      "segment": "financing",
-      "source": "Meta 3Q26 10-Q, Note 10",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
-    },
-    {
-      "claim": "Meta keeps a contingent obligation to buy up to $14.72bn of cloud capacity over five years. The amount falls if the provider resells the capacity, which is a buyer backstop for a neocloud build. Matching it to Nebius's $15bn resale commitment (Mar 2026) is our inference.",
-      "company": "Meta Platforms",
-      "date": "2026-10-22",
-      "direction": "supports",
-      "numbers": "$14.72bn, unchanged since 1Q26.",
-      "segment": "financing",
-      "source": "Meta 3Q26 10-Q, Note 10; Nebius release 16 Mar 2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
-    },
-    {
-      "claim": "Nebius CRO says price per MW keeps rising in capacity auctions, 2027 capacity would sell out, and Nebius does not carry CoreWeave-style debt.",
-      "company": "Nebius",
-      "date": "2026-10-21",
-      "direction": "neutral",
-      "numbers": "Management talks pricing power while the sector's debt reprices; no dollar figures given (CNBC via Slicast).",
-      "segment": "neocloud",
-      "source": "CNBC, via Slicast",
-      "url": "https://slicast.com/article/23ctzb"
     }
   ],
   "order": 5,
   "question": "Can neoclouds keep raising money below what their assets earn?",
   "status": "weakening",
-  "summary": "Still weakening for anyone without a top-tier customer, but the leader shows the escape route: CoreWeave raised $3B of equity from Jane Street (also a customer) plus $650M of ATM stock and expects $1.5B more in prepayments, and says parent funding for its backlog is covered through 2027; its $4.3B Meta-backed loan priced at SOFR + 300. Against that, Nvidia's CFO says it will be selective about new neoclouds (single source) and neocloud stocks fell about 11-12% on 4 December when OpenAI's revenue stall was reported. Neoclouds raise below asset returns only when a hyperscaler or lab contract, or a customer's own balance sheet, stands behind them. Status unchanged.",
+  "summary": "Weakening further below the top tier. CoreWeave covered its 2027 backlog with $3B of equity, prepayments and an investment-grade DDTL, but its stock still leaves the Nasdaq-100 on 21 December. Below it, Nscale paused its Anthropic campus because project financing and an Nvidia guarantee have not closed, and Nvidia's 10-Q cut neocloud commitments from $36B to $32B and warned of delayed capital raising. Neoclouds raise below asset returns only with a hyperscaler or lab contract plus a third-party backstop, and the main backstop provider is pulling back. Older evidence was folded into this verdict to keep 40 items. Status unchanged: weakening.",
   "title": "Neocloud funding access",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "headline": "CoreWeave closes $4.3B DDTL 4.5 at investment grade",
+      "segment": "financing",
+      "source": "Unusual Whales",
+      "summary": "The Meta-contract-backed delayed-draw loan closed on 14 December rated A- (Fitch), Baa1 (Moody's) and A (low) (DBRS) at SOFR + 300, an implied 7.4% yield, maturing December 2032; CoreWeave's weighted cost of debt was 7.9% at end-Q3 versus 12.2% at IPO.",
+      "url": "https://unusualwhales.com/news/coreweave-stock-rises-investment-grade-financing-facility-2026-12-14"
+    },
+    {
+      "headline": "CoreWeave raises $3B of equity and says 2027 backlog is funded",
+      "segment": "neocloud",
+      "source": "CoreWeave",
+      "summary": "Priced 7 December at $60 per share (25% premium to the 4 December close) plus 50 million warrants struck at $95, sold to Jane Street via underwriters; with about $650M of ATM stock and an expected $1.5B+ prepayment from a new customer, CoreWeave says parent-level funding for its backlog through 2027 is covered.",
+      "url": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+    },
+    {
+      "headline": "CoreWeave dropped from the Nasdaq-100",
+      "segment": "neocloud",
+      "source": "Invezz",
+      "summary": "Nasdaq announced the removal after the 11 December close, effective before trading on 21 December; the stock closed at $40.75 that day, about 63% below its first-day index close, with about $46.9B of debt at end-September. Nebius stays in the index.",
+      "url": "https://invezz.com/news/2026/12/14/why-coreweave-kicked-out-nasdaq-100/"
+    },
+    {
+      "headline": "Nscale pauses its Anthropic campus in West Virginia pending financing",
+      "segment": "neocloud",
+      "source": "TechCrunch",
+      "summary": "Nscale began a managed ramp-down at the Monarch campus on 9 December; Anthropic has committed up to $45B over about six years for roughly a third of the initial 1.38 GW, financing is now expected in Q1 2027, the Nvidia guarantee is not finalized and the IPO has slipped to 2027.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "headline": "Nvidia cuts neocloud commitments to $32B and adds funding warnings",
+      "segment": "financing",
+      "source": "FourWeekMBA",
+      "summary": "Nvidia's 9 December 10-Q shows cloud-service commitments to neoclouds down from $36B to $32B, mostly not yet in effect and conditional on the partner securing financing; it also lists $3.5B of land, power and shell guarantees and warns of delays in capital raising and in securing land and power. Figures are from a secondary reading of the filing.",
+      "url": "https://fourweekmba.com/ai-nvidias-10-q-adds-7-warnings-on-neocloud-funding-and-power/"
+    },
+    {
+      "headline": "Applied Digital pays about 9.6% for Meta-leased Louisiana debt",
+      "segment": "developer",
+      "source": "Fortune",
+      "summary": "A project subsidiary priced $1.49B of 8.5% 2031 notes at 95.6 (BB- preliminary from Fitch) for one 150 MW building at Delta Forge 1, under a 15-year, $7.5B Meta-guaranteed lease; $989M sits in escrow and must be repaid if Louisiana does not approve the power agreement by June 2027. Build cost is $11-13M per MW.",
+      "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/"
+    },
+    {
+      "headline": "CoinShares: AI leases earn $1.8-2.4M per MW a year",
+      "segment": "developer",
+      "source": "Wisevoter (citing CoinShares)",
+      "summary": "A CoinShares report published 8 December puts signed AI data center lease revenue at $1.8-2.4M per MW per year against $0.6-0.8M from bitcoin mining, and cites Hut 8 and Cipher project bonds at 6.125% and 7.125%.",
+      "url": "https://wisevoter.com/world/2026/12/08/bitcoin-miners-ai-data-center-leases"
+    },
+    {
+      "headline": "Banks try to sell Oracle's $18B New Mexico loans ahead of earnings",
+      "segment": "financing",
+      "source": "Yahoo Finance",
+      "summary": "Some of the 20-plus banks in the $18B construction loan for Oracle's New Mexico campus are seeking to offload pieces (reported 7 December), and Citi, RBC and Cantor cut targets on 7-8 December; S&P estimated OpenAI at about half of Oracle's backlog. Oracle reports fiscal Q2 after the close on 14 December.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/banks-want-18-billion-oracle-152109620.html"
+    },
+    {
+      "headline": "Texas approves AWS 1.2 GW behind-the-meter deal at Comanche Peak",
+      "segment": "energy",
+      "source": "Crypto Briefing",
+      "summary": "The PUCT approved Vistra supplying 1.2 GW from the Comanche Peak nuclear plant directly to an adjacent AWS campus of about 435 acres, bypassing the ERCOT grid; no price terms disclosed. Single source (relaying a DCD report).",
+      "url": "https://cryptobriefing.com/puct-approves-aws-vistra-comanche-peak-deal"
+    },
+    {
+      "headline": "Argentina's Super RIGI reaches the Senate floor this week",
+      "segment": "financing",
+      "source": "Diario Rio Negro",
+      "summary": "The Senate plans to vote on 17 December with agreed amendments, so the bill returns to Diputados for a final vote expected 22 December; the regime targets projects above $1B, including AI data centers.",
+      "url": "https://www.rionegro.com.ar/politica/extraordinarias-en-el-congreso-el-gobierno-busca-aprobar-la-reforma-electoral-y-el-presupuesto-2027-en-una-semana-clave-4836135/"
+    }
+  ],
+  "kona": "The market split wider this week: CoreWeave's Meta-backed loan closed investment-grade at SOFR + 300 (about 7.4%), while Applied Digital paid about 9.6% for Meta-leased construction debt with most proceeds escrowed until power is approved, and Nscale stopped building for Anthropic because project financing and an Nvidia guarantee are not closed. For Kona that means lenders will price the offtake contract and the power approval, not the site: a signed take-or-pay with an investment-grade counterparty and a completed gas supply agreement should come before any debt raise, and construction debt should be budgeted at 9 to 10 percent or more before the Argentina premium. The Super RIGI goes to the Senate floor on 17 December and back to Diputados on 22 December; until it is law there are no RIGI benefits or guaranteed FX rights to put in a term sheet.",
+  "stale": "Players tab: CoreWeave status line (about $34B market cap at ~$61 on 20 Oct) is out of date; the stock closed at $40.75 on 11 Dec and leaves the Nasdaq-100 on 21 Dec. Players tab: Nscale status (IPO filed 18 Sept) and the Monarch gas-engine line (2 GW phase one, H1 2028) need updating for the construction pause, Q1 2027 financing target and IPO delay to 2027. Financing tab: Nvidia backstop text cites $36B of cloud agreements; the 10-Q now shows $32B. Players tab: Applied Digital capital stack should add the $1.49B 8.5% 2031 ComputeCo 4 notes priced at 95.6 (BB-).",
+  "title": "Contract-backed debt clears, project and sponsor debt does not"
+}

@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "Texas PUCT approved a 1.2 GW behind-the-meter supply from Vistra's Comanche Peak nuclear plant to an adjacent AWS campus of about 435 acres, bypassing ERCOT (single source).",
+      "company": "AWS / Vistra",
+      "date": "2026-12-14",
+      "direction": "supports",
+      "numbers": "No price terms disclosed. Behind-the-meter is now regulator-approved at gigawatt scale for nuclear as well as gas.",
+      "segment": "energy",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/puct-approves-aws-vistra-comanche-peak-deal"
+    },
+    {
       "claim": "Williams signed definitive agreements for Project Argo, 2.5 GW of on-site gas generation with new pipelines for an unnamed IG hyperscaler in Texas, first power Q4 2028, 20-year term from 2030.",
       "company": "Williams",
       "date": "2026-12-02",
@@ -346,5 +356,5 @@
   "status": "strengthening",
   "summary": "Gigawatt-scale gas-to-power is now contracted, not just announced: Williams' Project Argo (2.5 GW, 20 years, IG hyperscaler), the Vistra-Diamondback-Helix 486 MW islanded plant with a producer supplying gas and water (15-year PPA to a frontier lab), and SpaceX's 4.3 GW Bloom fuel-cell permit at Starbase. Delivery still lags: Cleanview counts over 115 GW announced against 4.9 GW operating, Argo's first power is late 2028, and Bloom would need years to build 4.3 GW. Costs implied this week run about $3,000-4,700 per kW. The producer-backed Midland model is the closest analogue yet to a Vaca Muerta site. Status unchanged: strengthening.",
   "title": "Behind-the-meter and gas-to-compute",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

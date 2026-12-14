@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "The Meta-backed $4.3B DDTL 4.5 closed rated A- (Fitch), Baa1 (Moody's), A (low) (DBRS) at SOFR + 300, implied yield 7.4%, maturing December 2032.",
+      "company": "CoreWeave",
+      "date": "2026-12-14",
+      "direction": "supports",
+      "numbers": "Same week the parent was removed from the Nasdaq-100 and its stock closed at $40.75 with about $46.9B of debt: the contract, not the sponsor, carried the rating.",
+      "segment": "financing",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/coreweave-stock-rises-investment-grade-financing-facility-2026-12-14"
+    },
+    {
+      "claim": "Priced $1.49B of 8.5% 2031 notes at 95.6 (about 9.6% yield, BB- preliminary) for a 150 MW building leased 15 years to a Meta subsidiary with a Meta guarantee.",
+      "company": "Applied Digital",
+      "date": "2026-12-08",
+      "direction": "against",
+      "numbers": "A Meta guarantee did not buy investment grade: $989M sits in escrow pending Louisiana power approval by June 2027, and the yield is above March's Oracle-leased (6.75%) and June's CoreWeave-leased (7%) bonds. Construction and power-approval risk is being priced on top of tenant credit.",
+      "segment": "developer",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/"
+    },
+    {
       "claim": "CoreWeave priced its $4.3B DDTL 4.5, backed by contracted customer workloads, at SOFR + 300 bps; Bloomberg reported orders above $8B.",
       "company": "CoreWeave",
       "date": "2026-12-07",
@@ -378,28 +398,12 @@
       "segment": "financing",
       "source": "BigGo Finance, citing PitchBook LCD",
       "url": "https://finance.biggo.com/news/5b44ab5d-e597-4f4b-94cf-47a5ae305bac"
-    },
-    {
-      "claim": "AMD agreed credit support for TensorWave's 222 MW lease at Fermi, a chip supplier standing behind a neocloud tenant.",
-      "company": "Fermi America",
-      "date": "2026-10-13",
-      "direction": "supports",
-      "segment": "energy",
-      "source": "Weekly briefing, 19 Oct"
-    },
-    {
-      "claim": "Wells Fargo puts AWS- or Nvidia-backed data center bonds at about 6.8–7.2% and CoreWeave- or Oracle-backed at 8–9% or more.",
-      "company": "Market",
-      "date": "2026-10-12",
-      "direction": "supports",
-      "segment": "financing",
-      "source": "Weekly briefing, 12 Oct (Wells Fargo)"
     }
   ],
   "order": 1,
   "question": "Does the tenant's credit, not the asset, set what developers and neoclouds pay to borrow?",
   "status": "strengthening",
-  "summary": "Confirmed again: CoreWeave's Meta-backed $4.3B DDTL 4.5 priced at SOFR + 300 (orders above $8B) in the week its stock fell 12% on OpenAI worries, so the loan cleared far inside the parent's own credit (2032 notes near 16.7% a week earlier). Hut 8's 18-year frontier-lab lease and Applied Digital's 18-year IG lease show long-dated landlord paper still prices on the tenant. Contract-backed IG debt sits near 6-7%, unwrapped GPU debt at 9-11% or more, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening.",
+  "summary": "Strengthening, with a qualifier this week: tenant credit sets the price once the asset is built and the contract is live, but not before. CoreWeave's Meta-backed DDTL 4.5 closed at A-/Baa1 and SOFR + 300 (about 7.4%) in the same week the parent lost its Nasdaq-100 seat, so the contract carried the rating. Applied Digital, also with a Meta guarantee, paid about 9.6% and BB- because its building is unbuilt and its power agreement unapproved, with $989M escrowed until it is. Contract-backed operating debt sits near 6-7.5%, construction-stage debt behind the same tenants at 8.5-10%, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening.",
   "title": "Tenant credit sets the cost of capital",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

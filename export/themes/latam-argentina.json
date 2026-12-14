@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "The Senate plans to vote the Super RIGI with agreed amendments on 17 December; it then returns to Diputados for a final vote expected 22 December.",
+      "company": "Argentina (Congress)",
+      "date": "2026-12-14",
+      "direction": "neutral",
+      "numbers": "Still not law; no benefits or guaranteed FX rights until both chambers pass it and it is promulgated.",
+      "segment": "policy",
+      "source": "Diario Rio Negro",
+      "url": "https://www.rionegro.com.ar/politica/extraordinarias-en-el-congreso-el-gobierno-busca-aprobar-la-reforma-electoral-y-el-presupuesto-2027-en-una-semana-clave-4836135/"
+    },
+    {
       "claim": "Corporate and provincial external bond issuance, averaging about $1.3B a month since October 2025, fell to zero in November as country risk rose almost 200 bps to 977; the government is lining up a $5B China swap draw and a $4B IDB loan for 2027 maturities.",
       "company": "Argentina (sovereign)",
       "date": "2026-12-06",
@@ -209,5 +219,5 @@
   "status": "weakening",
   "summary": "Still weakening on cost of capital, with the first policy offsets now visible. External issuance by Argentine companies and provinces stopped in November as country risk rose to about 977 bps (from about 400 in July), and the 2028 forward rate implies the market is pricing the 2027 election. On the other side, the Super RIGI is in extraordinary sessions with a Senate draft that requires data centers to self-supply power (which fits Kona), YPF says it is negotiating a Vaca Muerta mega data center, and the Argentina LNG FID roughly doubles committed RIGI investment for 2027. Stargate Argentina remains a letter of intent, and JERA and GS Group compete for the same tenants at far lower country risk. Status unchanged: weakening.",
   "title": "Argentina and Latin America",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }
