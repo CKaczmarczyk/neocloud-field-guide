@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "Says it resold a GPU cluster Microsoft returned after a three-year contract at a 12% premium to Microsoft's price, live with a new customer in 6.5 hours.",
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "direction": "supports",
+      "numbers": "Management statement on one cluster; size and new term not given. In 1Q it cited a 20% premium on all renewals, mostly GPUs four or more years old.",
+      "segment": "financing",
+      "source": "Oracle 2Q FY27 call (Benzinga transcript)",
+      "url": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript"
+    },
+    {
       "claim": "CoreWeave raised its on-demand 8-GPU node prices on 1 December: H100 to $8.07 per GPU-hour from $6.16 and A100 to $4.24 from $2.70; Crusoe's H100 rose to $4.50 from $3.90 (single source).",
       "company": "CoreWeave / Crusoe",
       "date": "2026-12-01",

@@ -1,6 +1,16 @@
 {
   "evidence": [
     {
+      "claim": "Disclosed a $15.7B committed supplier facility at a fixed 5.5%, secured by the financed equipment, amortizing over five years.",
+      "company": "Oracle",
+      "date": "2026-12-14",
+      "direction": "against",
+      "numbers": "Its unsecured notes sold in November carry 7.00% to 8.65% coupons. Same borrower, cheaper money when equipment secures it: collateral and amortization matter as well as credit. Supplier terms may include a commercial subsidy.",
+      "segment": "financing",
+      "source": "Oracle 2Q FY27 call (Benzinga transcript)",
+      "url": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript"
+    },
+    {
       "claim": "The Meta-backed $4.3B DDTL 4.5 closed rated A- (Fitch), Baa1 (Moody's), A (low) (DBRS) at SOFR + 300, implied yield 7.4%, maturing December 2032.",
       "company": "CoreWeave",
       "date": "2026-12-14",
@@ -388,22 +398,12 @@
       "segment": "financing",
       "source": "The Star, citing Reuters and the FT",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/10/17/anthropic-offers-blackstone-double-digit-yield-in-chip-financing-deal-ft-reports"
-    },
-    {
-      "claim": "JPMorgan and Goldman guaranteed only the $1.3B lease-backed term loan in Volta's $5.0B package; the $3.7B GPU term loan was sold best-efforts.",
-      "company": "Volta",
-      "date": "2026-10-14",
-      "direction": "supports",
-      "numbers": "Both loans priced at about 11.2% to 11.75% yield to maturity, per PitchBook LCD data (single source).",
-      "segment": "financing",
-      "source": "BigGo Finance, citing PitchBook LCD",
-      "url": "https://finance.biggo.com/news/5b44ab5d-e597-4f4b-94cf-47a5ae305bac"
     }
   ],
   "order": 1,
   "question": "Does the tenant's credit, not the asset, set what developers and neoclouds pay to borrow?",
   "status": "strengthening",
-  "summary": "Strengthening, with a qualifier this week: tenant credit sets the price once the asset is built and the contract is live, but not before. CoreWeave's Meta-backed DDTL 4.5 closed at A-/Baa1 and SOFR + 300 (about 7.4%) in the same week the parent lost its Nasdaq-100 seat, so the contract carried the rating. Applied Digital, also with a Meta guarantee, paid about 9.6% and BB- because its building is unbuilt and its power agreement unapproved, with $989M escrowed until it is. Contract-backed operating debt sits near 6-7.5%, construction-stage debt behind the same tenants at 8.5-10%, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening.",
+  "summary": "Strengthening, with a qualifier this week: tenant credit sets the price once the asset is built and the contract is live, but not before. CoreWeave's Meta-backed DDTL 4.5 closed at A-/Baa1 and SOFR + 300 (about 7.4%) in the same week the parent lost its Nasdaq-100 seat, so the contract carried the rating. Applied Digital, also with a Meta guarantee, paid about 9.6% and BB- because its building is unbuilt and its power agreement unapproved, with $989M escrowed until it is. Contract-backed operating debt sits near 6-7.5%, construction-stage debt behind the same tenants at 8.5-10%, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening. Folded 15 December: in Volta's $5.0B package (14 October), banks guaranteed only the $1.3B lease-backed loan, and both loans yielded about 11.2% to 11.75%.",
   "title": "Tenant credit sets the cost of capital",
   "updated": "2026-12-14"
 }
