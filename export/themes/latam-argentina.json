@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Country risk fell to its lowest since late October after the US renewed a $20B swap and the IMF released $845M.",
+      "company": "Argentina (sovereign)",
+      "date": "2026-12-21",
+      "direction": "supports",
+      "numbers": "About 793 bps against 940 on 11 December; still too high to refinance in markets, per Ambito.",
+      "segment": "policy",
+      "source": "Ambito",
+      "url": "https://ambito.com/finanzas/el-riesgo-pais-perfora-los-800-puntos-basicos-una-nueva-suba-los-bonos-dolares-n6358139"
+    },
+    {
+      "claim": "Senate passed the Super RIGI 42-28 with changes; it returns to Diputados, with a session expected 22 December.",
+      "company": "Argentina (Congress)",
+      "date": "2026-12-18",
+      "direction": "supports",
+      "numbers": "$1B minimum, 15% tax, 30-year stability. Large loads must bring new generation; not yet law.",
+      "segment": "policy",
+      "source": "Shale24",
+      "url": "https://www.shale24.com/electricidad/el-senado-aprobo-super-rigi-pide-grandes-consumos-electricos-como-centros-datos-lleguen-nueva-generacion-n2325"
+    },
+    {
+      "claim": "Congress passed a five-year EXIM renewal through 2031.",
+      "company": "US EXIM",
+      "date": "2026-12-16",
+      "direction": "supports",
+      "numbers": "Sent to the President; signature not confirmed. The current charter ends 31 December.",
+      "segment": "policy",
+      "source": "Brownstein",
+      "url": "https://www.bhfs.com/insight/congress-reauthorizes-exim-through-2031/"
+    },
+    {
       "claim": "The Senate plans to vote the Super RIGI with agreed amendments on 17 December; it then returns to Diputados for a final vote expected 22 December.",
       "company": "Argentina (Congress)",
       "date": "2026-12-14",
@@ -11,6 +41,16 @@
       "url": "https://www.rionegro.com.ar/politica/extraordinarias-en-el-congreso-el-gobierno-busca-aprobar-la-reforma-electoral-y-el-presupuesto-2027-en-una-semana-clave-4836135/"
     },
     {
+      "claim": "Unveiled a $10B-plus AI campus at Loma de la Lata, with EXIM interested in lending up to $3.5B for the first phase.",
+      "company": "Pampa Energia / Firebird",
+      "date": "2026-12-14",
+      "direction": "supports",
+      "numbers": "35 MW possibly in 2027 and up to 780 MW by the end of that year; the letter is not a commitment and no customer is disclosed.",
+      "segment": "energy",
+      "source": "IntelliNews",
+      "url": "https://www.intellinews.com/argentinas-10bn-ai-campus-and-seabed-mining-pact-rest-on-non-binding-paper/"
+    },
+    {
       "claim": "Corporate and provincial external bond issuance, averaging about $1.3B a month since October 2025, fell to zero in November as country risk rose almost 200 bps to 977; the government is lining up a $5B China swap draw and a $4B IDB loan for 2027 maturities.",
       "company": "Argentina (sovereign)",
       "date": "2026-12-06",
@@ -19,6 +59,16 @@
       "segment": "policy",
       "source": "La Nacion (opinion, Marcos Buscaglia)",
       "url": "https://www.lanacion.com.ar/economia/entro-la-argentina-en-un-sudden-stop-de-capitales-nid06122026/"
+    },
+    {
+      "claim": "A $1.2B loan for a 300 MW ByteDance-linked site at Pecem stalled as lenders reviewed new US chip licensing rules (single source).",
+      "company": "Omnia / ByteDance (Brazil)",
+      "date": "2026-12-04",
+      "direction": "against",
+      "numbers": "Expected to close in November; some banks had already approved it.",
+      "segment": "financing",
+      "source": "SITEPD citing Folha",
+      "url": "https://sitepd.org.br/2026/12/04/regras-americanas-sobre-chips-ameacam-financiamento-de-data-center-da-bytedance-no-brasil/"
     },
     {
       "claim": "YPF's CEO confirmed YPF is negotiating to host a mega data center on surplus Vaca Muerta gas. The Super RIGI (US$1B minimum, 15% income tax, FX freedom by year 3, 30-year stability) passed Diputados; the Senate draft requires electro-intensive projects to bring their own generation and 20% local content.",
@@ -216,8 +266,8 @@
   ],
   "order": 8,
   "question": "Is Argentina, or Latin America, becoming investable for AI compute?",
-  "status": "weakening",
-  "summary": "Still weakening on cost of capital, with the first policy offsets now visible. External issuance by Argentine companies and provinces stopped in November as country risk rose to about 977 bps (from about 400 in July), and the 2028 forward rate implies the market is pricing the 2027 election. On the other side, the Super RIGI is in extraordinary sessions with a Senate draft that requires data centers to self-supply power (which fits Kona), YPF says it is negotiating a Vaca Muerta mega data center, and the Argentina LNG FID roughly doubles committed RIGI investment for 2027. Stargate Argentina remains a letter of intent, and JERA and GS Group compete for the same tenants at far lower country risk. Status unchanged: weakening.",
+  "status": "mixed",
+  "summary": "Moved from weakening to mixed. Three things improved in a week: country risk fell to about 793 bps from 940 and a 977 peak, the Super RIGI passed the Senate 42-28 with a final vote expected 22 December, and Pampa and Firebird obtained a US EXIM letter of interest for up to $3.5B, the first named foreign lender interest in an Argentine AI campus. The numbers do not yet match the announcements: the letter is not a commitment, no customer is named, the first phase is 35 MW, sovereign market access is still shut, and Stargate Argentina remains a letter of intent. In Brazil, new US chip rules stalled a $1.2B loan for a ByteDance-linked site. The status would move to strengthening on an enacted law plus a signed tenant or a binding loan.",
   "title": "Argentina and Latin America",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

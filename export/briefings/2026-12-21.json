@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "headline": "Pampa and Firebird unveil a $10B-plus AI campus at Loma de la Lata with a $3.5B EXIM letter of interest",
+      "segment": "financing",
+      "source": "IntelliNews; EXIM renewal per Brownstein",
+      "summary": "Announced 14 December: 35 MW possibly running in 2027, with up to 780 MW targeted by the end of that year, on Pampa's existing gas plant in Neuquen. The EXIM letter is not a commitment, no customer is named, and it is unclear whether 780 MW is computing load or total draw; separately, Congress passed a five-year EXIM renewal (to 2031) that had not been confirmed as signed.",
+      "url": "https://www.intellinews.com/argentinas-10bn-ai-campus-and-seabed-mining-pact-rest-on-non-binding-paper/"
+    },
+    {
+      "headline": "Super RIGI clears Argentina's Senate 42-28; final vote expected 22 December",
+      "segment": "financing",
+      "source": "Shale24; terms per Infobae",
+      "summary": "Passed in the early hours of 18 December with changes, so it returns to Diputados. Terms: $1B minimum, 15% income tax, 30-year stability, export dollars freed 20/40/100% over three years. Large power users must bring new generation; the current reference rule (about 80 MW and up) asks for 80% new energy and 115% firm capacity for data centers.",
+      "url": "https://www.shale24.com/electricidad/el-senado-aprobo-super-rigi-pide-grandes-consumos-electricos-como-centros-datos-lleguen-nueva-generacion-n2325"
+    },
+    {
+      "headline": "Argentina country risk falls to about 793 from 940 in ten days",
+      "segment": "financing",
+      "source": "Ambito; Perfil",
+      "summary": "JP Morgan's spread hit its lowest since late October on 21 December after the US renewed its $20B swap through October 2027 and the IMF released $845M; reserves are $51.8B, the highest since 2019. Ambito says the level is still too high for Argentina to refinance in markets.",
+      "url": "https://ambito.com/finanzas/el-riesgo-pais-perfora-los-800-puntos-basicos-una-nueva-suba-los-bonos-dolares-n6358139"
+    },
+    {
+      "headline": "TeraWulf sells $5.25B of bonds at a 10.9% yield, and Anthropic pays part of the interest",
+      "segment": "developer",
+      "source": "JunkBondInvestor; split confirmed by Data Center Frontier",
+      "summary": "The 10.25% notes due 2031, priced at 97.5 on 16 December, fund the 401 MW Kentucky campus leased to Anthropic for 20 years ($19.3B of rent). Anthropic covers 1.6875 points (about $89M a year), leaving TeraWulf at 8.5625%; Google backstops the leases but does not guarantee the bonds.",
+      "url": "https://www.junkbondinvestor.com/p/credit-weekly-good-luck-to-the-next"
+    },
+    {
+      "headline": "Small neocloud Corvex borrows against GPUs at 15%",
+      "segment": "neocloud",
+      "source": "Corvex 8-K (SEC)",
+      "summary": "An 8-K dated 17 December shows a $38.25M, three-year amortizing loan from GPU Finance (USD.AI), secured by the servers and a customer contract, with a 1.2x debt service coverage covenant. CoreWeave's Meta-backed loan the same week carried an implied 7.4%.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001734750/000121390026130574/ea0315771-8k_corvex.htm"
+    },
+    {
+      "headline": "Anthropic in talks for about $17B of debt to buy Nvidia chips",
+      "segment": "financing",
+      "source": "Reuters via MarketScreener",
+      "summary": "Blackstone, Apollo and Goldman are in talks under Nvidia's $500B financing platform, where Nvidia has said it could backstop up to 25% of deals; a close is likely in the new year. Reuters rests on one unnamed source, following a Bloomberg report; nothing is signed and no pricing is given.",
+      "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Anthropic-in-talks-for-17-billion-financing-to-buy-Nvidia-chips-source-says-54963462/"
+    },
+    {
+      "headline": "Anthropic takes 55 MW in Sydney for 15 years at about US$1.9B",
+      "segment": "developer",
+      "source": "Reuters via SRN News",
+      "summary": "Macquarie Technology's lease (over A$3B) implies about $190 per kW-month by our arithmetic, on about A$1.1B of capex, with the site fully operational by the end of fiscal 2028. It shows a frontier lab will sign long terms at tens of megawatts outside the US.",
+      "url": "https://srnnews.com/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre-shares-jump/"
+    },
+    {
+      "headline": "Texas grid study slips six months to October 2027",
+      "segment": "energy",
+      "source": "Data Center Dynamics",
+      "summary": "ERCOT proposed on 17 December publishing Batch Zero results on 8 October 2027 instead of April, with developer commitments due that December. 344 large loads totalling 180.1 GW qualify, against a record system peak of 91 GW.",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+    },
+    {
+      "headline": "Regulators clear two dedicated gas plants for hyperscalers",
+      "segment": "energy",
+      "source": "AxonTechnic; mGrid",
+      "summary": "Ohio approved the 500 MW off-grid Neo plant with a 260 MW battery for a data center identified as Meta's (17 December, 6-1), using 27 small and mid-size turbines and four engines. Texas granted air permits for Chevron's 2.67 GW Kilby plant for Microsoft (16 December); Chevron's investment decision is still pending and first power is targeted for 2028.",
+      "url": "https://axontechnic.com/ohio-siting-board-approves-neo-500-mw-behind-the-meter-gas-plant-meta"
+    },
+    {
+      "headline": "GPU list prices rise while a traded index falls",
+      "segment": "neocloud",
+      "source": "GPU Rental Prices; Ornn",
+      "summary": "Median on-demand H100 is $3.71 per hour in December, up 5.6% on November, but Ornn's H100 index is about $2.63, down 9.3% in a month, with H200 down 15% and B200 down 14%. Each figure rests on one tracker, and the two measure different things.",
+      "url": "https://gpurentalprices.com/gpu-price-index/2026-12"
+    }
+  ],
+  "kona": "Kona now has a named rival in its own basin: Pampa and Firebird hold a US EXIM letter of interest for up to $3.5B, though nothing is binding and no customer is disclosed. That makes EXIM the first debt door to knock on (US chips and power equipment, charter extension to 2031 passed by Congress and awaiting signature), while the TeraWulf bond gives Kona a new ask for any lab tenant: a third-party lease backstop plus a share of the interest. Do not put Super RIGI terms in a term sheet until Diputados votes, expected 22 December, and note its $1B minimum: a 20-50 MW powered shell likely falls short unless the chips are counted, so keep the ordinary RIGI route open.",
+  "stale": "Kona tab, currency and country risk: says the spread peaked at 655 bps on 2 October and settled near 600; it later reached 977 and is about 793 on 21 December. The 600 bps figure in the SpaceX comparison is out of date too. Financing tab, Argentina pipeline row: says no Argentine data center has disclosed DFI or ECA financing and calls Super RIGI proposed; add the $3.5B EXIM letter of interest for Pampa and Firebird (non-binding) and the Senate vote. Players tab, TeraWulf: add the $5.25B 10.25% 2031 Raylan Finance notes with Anthropic's interest share. Financing tab, debt cost table: add Corvex and USD.AI at 15% as the sub-scale GPU loan comp. Models tab GPU rental table: the H100 range still tops out at $6.16, but CoreWeave's list price has been $8.07 since 1 December.",
+  "title": "Vaca Muerta gets a $10B rival, and a lab starts paying its landlord's interest"
+}

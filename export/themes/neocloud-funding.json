@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Five-year CDS fell 105 bps in a day after the investment-grade loan closed (single source).",
+      "company": "CoreWeave",
+      "date": "2026-12-17",
+      "direction": "neutral",
+      "numbers": "About 1,180 bps, still distressed for the parent; Q3 capex was $9.44B against $1.98B of operating cash flow.",
+      "segment": "neocloud",
+      "source": "The Inference",
+      "url": "https://theinference.org/article/credit-markets-cut-coreweave-s-default-risk-105-basis-points-in-a-day"
+    },
+    {
+      "claim": "Raised $38.25M against GPUs and a customer contract from GPU Finance (USD.AI).",
+      "company": "Corvex",
+      "date": "2026-12-17",
+      "direction": "against",
+      "numbers": "15.0% over three years, amortizing: the going rate for a sub-scale operator.",
+      "segment": "neocloud",
+      "source": "Corvex 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001734750/000121390026130574/ea0315771-8k_corvex.htm"
+    },
+    {
+      "claim": "In talks with Blackstone, Apollo and Goldman for about $17B to buy Nvidia chips directly under Nvidia's financing platform (single unnamed source per Reuters).",
+      "company": "Anthropic / Nvidia",
+      "date": "2026-12-16",
+      "direction": "against",
+      "numbers": "Nvidia could backstop up to 25%. If labs own chips, neoclouds lose part of their financing role (inference).",
+      "segment": "financing",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/news/Anthropic-in-talks-for-17-billion-financing-to-buy-Nvidia-chips-source-says-54963462/"
+    },
+    {
       "claim": "Says it is fully funded for FY27 to FY30 excluding refinancing, with about $110B of outlays deferred: $40B customer prepayments, $45B customer-provided hardware, $25B vendor financing.",
       "company": "Oracle",
       "date": "2026-12-14",
@@ -365,42 +395,12 @@
       "segment": "developer",
       "source": "Galaxy 3Q26 call; 3Q26 financial supplement (Ex.99.3)",
       "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/exhibit993-glxyhistorica.htm"
-    },
-    {
-      "claim": "Musk predicts stranded compute in half-built data centers and consolidation among more than 200 neoclouds, saying debt markets have almost shut for firms without substantial non-AI revenue.",
-      "company": "Neoclouds (Musk)",
-      "date": "2026-10-25",
-      "direction": "against",
-      "numbers": "Opinion from an interested party; no data given (single source).",
-      "segment": "financing",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/musk-lenders-stop-funding-ai-data-centers/"
-    },
-    {
-      "claim": "Shares closed at $54.24, after a 52-week low of $53.50, down about 13% on the week and 54% over a year, market value about $30B; Bernstein downgraded on financing worries.",
-      "company": "CoreWeave",
-      "date": "2026-10-23",
-      "direction": "against",
-      "numbers": "Liabilities $72B against $104B backlog; Benzinga put bond yields above 15.5%.",
-      "segment": "neocloud",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/10/23/coreweave-is-down-xx-in-a-week-heres-the-price-at/"
-    },
-    {
-      "claim": "JPMorgan Private Bank says lenders now want cash-flow proof. (single source, secondary summary)",
-      "company": "Neoclouds (JPMorgan note)",
-      "date": "2026-10-23",
-      "direction": "supports",
-      "numbers": "$266B AI bonds in 2026; CoreWeave CDS record 1,194.5 bps; its 2031 notes touched 16% then near 14%.",
-      "segment": "financing",
-      "source": "Startup Fortune",
-      "url": "https://startupfortune.com/jpmorgan-says-lenders-now-demand-proof-ai-firms-can-repay-debt/"
     }
   ],
   "order": 5,
   "question": "Can neoclouds keep raising money below what their assets earn?",
   "status": "weakening",
-  "summary": "Weakening further below the top tier. CoreWeave covered its 2027 backlog with $3B of equity, prepayments and an investment-grade DDTL, but its stock still leaves the Nasdaq-100 on 21 December. Below it, Nscale paused its Anthropic campus because project financing and an Nvidia guarantee have not closed, and Nvidia's 10-Q cut neocloud commitments from $36B to $32B and warned of delayed capital raising. Neoclouds raise below asset returns only with a hyperscaler or lab contract plus a third-party backstop, and the main backstop provider is pulling back. Older evidence was folded into this verdict to keep 40 items. Status unchanged: weakening. Folded 15 December: SpaceX is the exception, with $25B of BBB-tier notes at 5.855% backed by group cash flow and a reported $40B Apollo-led chip package.",
+  "summary": "Still weakening below the top tier, with some relief at the top. CoreWeave's five-year CDS fell 105 bps on 17 December and its shares rebounded after the investment-grade loan closed, but about 1,180 bps is still a distressed level for the parent. Small operators pay far more: Corvex borrowed at 15%. Nscale remains paused at Monarch, dropped its $1.65B Anyscale purchase, and has no IPO date, and Nvidia has cut its neocloud commitments to $32B. Labs are also starting to finance chips directly (Anthropic's $17B talks), which could bypass neoclouds. SpaceX remains the exception, backed by group credit. Folded 21 December: by late October lenders already wanted cash-flow proof and CoreWeave shares had fallen 54% in a year. Status unchanged.",
   "title": "Neocloud funding access",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

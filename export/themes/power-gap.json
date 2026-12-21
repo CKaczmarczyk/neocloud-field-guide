@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Says utilities confirmed 3.2 GW of its Texas projects as base load in Batch Zero (single source).",
+      "company": "IREN",
+      "date": "2026-12-18",
+      "direction": "against",
+      "numbers": "Status in the study is not energized capacity; IREN still needs about $6B for fiscal 2027 capex.",
+      "segment": "developer",
+      "source": "The Inference",
+      "url": "https://theinference.org/article/iren-confirms-3-2gw-of-texas-grid-capacity-in-ercot-s-batch-zero"
+    },
+    {
+      "claim": "Proposed publishing Batch Zero large-load study results on 8 October 2027, six months late.",
+      "company": "ERCOT",
+      "date": "2026-12-17",
+      "direction": "supports",
+      "numbers": "344 loads, 180.1 GW qualified; developer commitments due 7 December 2027.",
+      "segment": "policy",
+      "source": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+    },
+    {
       "claim": "Nvidia's 10-Q adds risk language that neocloud partners have had difficulty securing land and power and finishing data centers on schedule, which could leave planned capacity delayed or unavailable.",
       "company": "Nvidia",
       "date": "2026-12-09",
@@ -198,7 +218,7 @@
   "order": 3,
   "question": "Will chips arrive at sites that have no power in 2027?",
   "status": "strengthening",
-  "summary": "Utility dates are still slipping and the gap is shaping deals: a frontier lab took 486 MW of islanded gas at Midland because ERCOT supply comes no earlier than 2029, Hut 8 won an 18-year lease on 200 MW already energized, Microsoft dropped Nscale's UK flagship over a 2030s grid date, and Galaxy's 830 MW waits for late-2028 power. Nvidia's reported right to reclaim GPUs from delayed builds means the gap reallocates chips rather than strands them. The counterview remains: SpaceX is adding nearly 1 GW from TVA, and US grid additions surge from about 2028. Status unchanged.",
+  "summary": "Strengthening. ERCOT proposed moving its Batch Zero study results six months, to October 2027, with 180.1 GW qualified against a 91 GW record peak, so new Texas grid sites gain little certainty before late 2027. Sites already confirmed as base load gain scarcity value: IREN says 3.2 GW of its projects qualify. Earlier evidence still holds: a frontier lab took islanded gas at Midland, Hut 8 leased already energized capacity, and Nvidia warned that partners struggle to secure land and power. The counterview remains that US grid additions surge from about 2028. Status unchanged.",
   "title": "Power arriving after the chips",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

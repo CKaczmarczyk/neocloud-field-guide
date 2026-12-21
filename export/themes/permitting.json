@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Louisiana regulators approved seven gas units for Meta's Hyperion campus, 4-1.",
+      "company": "Entergy / Meta",
+      "date": "2026-12-16",
+      "direction": "against",
+      "numbers": "About 5,300 MW, $13B or more, with a 20-year contract and minimum bills.",
+      "segment": "energy",
+      "source": "mGrid",
+      "url": "https://mgrid.org/2026/12/17/louisiana-approves-5300-mw-of-gas-plants-for-meta-and-denies-a-bid-to-restart-under-a-new-federal-cost-law/"
+    },
+    {
+      "claim": "Warren, Blunt Rochester and Schneider proposed a federal electricity tax on AI data centers of 20 MW and up.",
+      "company": "US Senate Democrats",
+      "date": "2026-12-15",
+      "direction": "supports",
+      "numbers": "$0.10 per kWh, $0.20 above 500 MW; a bill, not law. The release does not address on-site power.",
+      "segment": "policy",
+      "source": "Office of Senator Warren",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/"
+    },
+    {
+      "claim": "Commissioners advanced a data center moratorium for unincorporated areas to a third reading, 9-3.",
+      "company": "Shelby County (Memphis)",
+      "date": "2026-12-14",
+      "direction": "supports",
+      "numbers": "The article says no data centers sit in those areas today, so the near-term effect is small.",
+      "segment": "policy",
+      "source": "Memphis Flyer",
+      "url": "https://www.memphisflyer.com/shelby-county-board-of-commissioners-advance-data-center-moratorium-ordinance-to-final-reading/"
+    },
+    {
       "claim": "Mississippi permit board rejected the environmental groups' appeal of SpaceXAI's 41-turbine Southaven air permit, citing insufficient evidence; one commissioner dissented.",
       "company": "SpaceX (SpaceXAI)",
       "date": "2026-11-10",
@@ -207,7 +237,7 @@
   "order": 7,
   "question": "Is opposition slowing builds, and where?",
   "status": "strengthening",
-  "summary": "Opposition became an election result: on 3 November voters backed restrictions in 38 of 39 counted local measures, including 25 MW caps and outright bans, and Democrats won Texas, Ohio and Georgia governorships on moratorium platforms; Goldman says moratorium-leaning states will hold 45% of planned US capacity by January. Developers are already adjusting (CoreWeave wrote to Texas's governor-elect, OpenAI pledged to pay for its own power), though pledges are voluntary and exclude leased sites. Earlier signals still hold: the Southaven court ruling, Amazon's Virginia withdrawal, Memphis's pause, and opposition reaching Patagonia. Status stays strengthening, now with state-level force behind it.",
+  "summary": "Opposition is still spreading, though regulators keep approving large plants tied to a named tenant. This week Shelby County, Tennessee advanced a moratorium on data centers in unincorporated areas 9-3, and three Democrats proposed a federal tax of 10 to 20 cents per kWh on AI data centers. Against that, Louisiana approved about 5,300 MW of gas for Meta, Texas permitted Kilby and Ohio approved Neo. The pattern is that projects with minimum bills, own power or local signatures pass, while speculative ones face restrictions. The November results still set the backdrop: voters backed limits in 38 of 39 local measures and new governors take office in January. Status unchanged.",
   "title": "Permitting and community backlash",
-  "updated": "2026-11-16"
+  "updated": "2026-12-21"
 }

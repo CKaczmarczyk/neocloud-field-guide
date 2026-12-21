@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Closed a $38.25M three-year GPU loan with GPU Finance (USD.AI), secured by servers and a customer contract.",
+      "company": "Corvex",
+      "date": "2026-12-17",
+      "direction": "supports",
+      "numbers": "15.0% fixed, 1.2x coverage covenant, against an implied 7.4% on CoreWeave's Meta-backed loan. Loan size differs hugely, so not all of the gap is tenant credit.",
+      "segment": "neocloud",
+      "source": "Corvex 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001734750/000121390026130574/ea0315771-8k_corvex.htm"
+    },
+    {
+      "claim": "Subsidiary Raylan Finance priced $5.25B of 10.25% secured notes due 2031 at 97.5 for the 401 MW campus leased to Anthropic for 20 years; Anthropic covers part of the interest.",
+      "company": "TeraWulf / Anthropic",
+      "date": "2026-12-16",
+      "direction": "supports",
+      "numbers": "Yield 10.9%; TeraWulf pays 8.5625 points, Anthropic 1.6875 (about $89M a year). Google backstops the leases, not the bonds, so lenders still charged junk pricing during construction.",
+      "segment": "developer",
+      "source": "JunkBondInvestor",
+      "url": "https://www.junkbondinvestor.com/p/credit-weekly-good-luck-to-the-next"
+    },
+    {
       "claim": "Disclosed a $15.7B committed supplier facility at a fixed 5.5%, secured by the financed equipment, amortizing over five years.",
       "company": "Oracle",
       "date": "2026-12-14",
@@ -378,32 +398,12 @@
       "segment": "developer",
       "source": "Data Center Dynamics",
       "url": "https://www.datacenterdynamics.com/en/news/duos-secures-cloud-provider-as-customer-for-20mw-of-data-center-capacity/"
-    },
-    {
-      "claim": "The tenant's own credit is drifting: Meta had negative free cash flow, moved to net debt, and created non-voting Class C stock for capital raising, among other purposes (also employee compensation, acquisitions, general corporate purposes). Management said it has no specific financing plans.",
-      "company": "Meta Platforms",
-      "date": "2026-10-21",
-      "direction": "neutral",
-      "numbers": "FCF -$2.12bn; cash and securities $82.45bn vs debt $83.67bn; capex $34.91bn = 106% of OCF.",
-      "segment": "financing",
-      "source": "Meta 3Q26 8-K Ex.99.1; 3Q26 call",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm"
-    },
-    {
-      "claim": "FT: Anthropic is offering Blackstone more than 10% on $9B of debt backed by Anthropic's five-year chip lease payments.",
-      "company": "Anthropic",
-      "date": "2026-10-16",
-      "direction": "supports",
-      "numbers": "Even the largest lab's lease paper prices at double digits when it is not wrapped by an investment-grade parent. Reuters could not verify (single source).",
-      "segment": "financing",
-      "source": "The Star, citing Reuters and the FT",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/17/anthropic-offers-blackstone-double-digit-yield-in-chip-financing-deal-ft-reports"
     }
   ],
   "order": 1,
   "question": "Does the tenant's credit, not the asset, set what developers and neoclouds pay to borrow?",
   "status": "strengthening",
-  "summary": "Strengthening, with a qualifier this week: tenant credit sets the price once the asset is built and the contract is live, but not before. CoreWeave's Meta-backed DDTL 4.5 closed at A-/Baa1 and SOFR + 300 (about 7.4%) in the same week the parent lost its Nasdaq-100 seat, so the contract carried the rating. Applied Digital, also with a Meta guarantee, paid about 9.6% and BB- because its building is unbuilt and its power agreement unapproved, with $989M escrowed until it is. Contract-backed operating debt sits near 6-7.5%, construction-stage debt behind the same tenants at 8.5-10%, and parent-level neocloud paper at distress yields. Older evidence was folded into this verdict to keep 40 items. Status unchanged: strengthening. Folded 15 December: in Volta's $5.0B package (14 October), banks guaranteed only the $1.3B lease-backed loan, and both loans yielded about 11.2% to 11.75%.",
+  "summary": "Strengthening, and the tenant is now paying for its own credit. TeraWulf's $5.25B bond for Anthropic's Kentucky campus yielded 10.9% even with a Google lease backstop, so Anthropic took on 1.6875 points of the coupon to bring the landlord to 8.5625%. At the other end, Corvex paid 15% on a small GPU loan against an unnamed customer, twice the 7.4% on CoreWeave's Meta-backed loan. The qualifier from last week holds: construction-stage debt costs more than operating debt behind the same class of tenant (Applied Digital about 9.6% with a Meta guarantee), so support has to cover the build period, not just the lease. Folded 21 December: in October Anthropic was reported offering over 10% on $9B of lease-backed debt, and Meta moved to net debt. Status unchanged.",
   "title": "Tenant credit sets the cost of capital",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

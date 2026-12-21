@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Anthropic agreed to cover part of the interest on its landlord's $5.25B bond.",
+      "company": "TeraWulf / Anthropic",
+      "date": "2026-12-16",
+      "direction": "supports",
+      "numbers": "About $89M a year on top of $19.3B of 20-year rent; the landlord's cost now depends on the lab twice.",
+      "segment": "developer",
+      "source": "JunkBondInvestor",
+      "url": "https://www.junkbondinvestor.com/p/credit-weekly-good-luck-to-the-next"
+    },
+    {
+      "claim": "Still seeking to close a round of up to $20B, with investors favouring Anthropic.",
+      "company": "OpenAI",
+      "date": "2026-12-16",
+      "direction": "supports",
+      "numbers": "$1.25T valuation against an earlier target of at least $1.4T; one investor says $11B closed in early November; run-rate about $50B.",
+      "segment": "financing",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"
+    },
+    {
+      "claim": "Anthropic leased 55 MW in Sydney for 15 years.",
+      "company": "Macquarie Technology / Anthropic",
+      "date": "2026-12-15",
+      "direction": "supports",
+      "numbers": "Over A$3B (US$1.9B), about $190 per kW-month by our arithmetic.",
+      "segment": "developer",
+      "source": "Reuters via SRN News",
+      "url": "https://srnnews.com/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre-shares-jump/"
+    },
+    {
       "claim": "Signed $42B of new cloud infrastructure contracts in the quarter, naming Google and Meta; management said it is confident in OpenAI but gave no exposure figure.",
       "company": "Oracle",
       "date": "2026-12-14",
@@ -278,7 +308,7 @@
   "order": 6,
   "question": "How exposed is the buildout to two labs?",
   "status": "strengthening",
-  "summary": "Strengthening. Concentration is now visible in construction schedules as well as prices: Nscale's Monarch campus, sized around up to $45B of Anthropic compute, stopped work until financing closes, and banks are trying to sell pieces of Oracle's $18B New Mexico loan while OpenAI is about half of Oracle's backlog. Earlier evidence still holds: OpenAI's run-rate stalled about 20% below target against about $750B of commitments, and more new supply is signed to unnamed frontier labs. The buildout's credit leans on two labs whose fortunes are diverging. Status unchanged.",
+  "summary": "Strengthening, and tilting further toward Anthropic. In one week Anthropic began paying part of a landlord's interest in Kentucky, leased 55 MW in Sydney, and was reported in talks for $17B of chip debt, while OpenAI was still trying to fill a round of up to $20B at a lower valuation than it first sought. The two labs' fortunes are diverging, so exposure to one is no longer the same risk as exposure to the other. Oracle still leans on OpenAI for about half its backlog by press estimates, and Nscale's Monarch campus is still waiting on finance for Anthropic's compute. Status unchanged.",
   "title": "Concentration on Anthropic and OpenAI",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }

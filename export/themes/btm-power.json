@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Ohio's siting board approved the 500 MW Neo gas plant, behind the meter and off grid, 6-1.",
+      "company": "Will-Power OH / Meta",
+      "date": "2026-12-17",
+      "direction": "supports",
+      "numbers": "27 turbines, four 2.5 MW engines and a 260 MW battery; state air permit comments close 30 December.",
+      "segment": "energy",
+      "source": "AxonTechnic",
+      "url": "https://axontechnic.com/ohio-siting-board-approves-neo-500-mw-behind-the-meter-gas-plant-meta"
+    },
+    {
+      "claim": "Texas granted air permits for the Kilby gas plant near Pecos.",
+      "company": "Chevron / Microsoft",
+      "date": "2026-12-16",
+      "direction": "supports",
+      "numbers": "2.67 GW, 20-year agreement, first power 2028. Management guides to an investment decision by year end; press says it could slip to 2027.",
+      "segment": "energy",
+      "source": "mGrid",
+      "url": "https://mgrid.org/2026/12/17/texas-grants-air-permits-for-chevrons-2-67-gw-microsoft-gas-plant-a-month-before-a-new-governor-takes-office/"
+    },
+    {
       "claim": "Texas PUCT approved a 1.2 GW behind-the-meter supply from Vistra's Comanche Peak nuclear plant to an adjacent AWS campus of about 435 acres, bypassing ERCOT (single source).",
       "company": "AWS / Vistra",
       "date": "2026-12-14",
@@ -354,7 +374,7 @@
   "order": 4,
   "question": "How fast are on-site and gas-to-compute builds scaling, and at what cost?",
   "status": "strengthening",
-  "summary": "Gigawatt-scale gas-to-power is now contracted, not just announced: Williams' Project Argo (2.5 GW, 20 years, IG hyperscaler), the Vistra-Diamondback-Helix 486 MW islanded plant with a producer supplying gas and water (15-year PPA to a frontier lab), and SpaceX's 4.3 GW Bloom fuel-cell permit at Starbase. Delivery still lags: Cleanview counts over 115 GW announced against 4.9 GW operating, Argo's first power is late 2028, and Bloom would need years to build 4.3 GW. Costs implied this week run about $3,000-4,700 per kW. The producer-backed Midland model is the closest analogue yet to a Vaca Muerta site. Status unchanged: strengthening.",
+  "summary": "Still strengthening, and permits are now following contracts. Ohio cleared the 500 MW off-grid Neo plant for a data center identified as Meta's, and Texas granted air permits for Chevron's 2.67 GW Kilby plant under a 20-year Microsoft agreement. Neo's mix of 27 small and mid-size turbines, four engines and a 260 MW battery is a useful reference for an islanded design. Delivery still lags: Kilby has no final investment decision and targets 2028, Argo's first power is late 2028, and SpaceX's 4.3 GW Bloom order rests on a permit filing, not a confirmed contract. Earlier implied costs ran about $3,000-4,700 per kW. Status unchanged.",
   "title": "Behind-the-meter and gas-to-compute",
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }
