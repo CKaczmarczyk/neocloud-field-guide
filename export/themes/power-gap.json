@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "CoreWeave will pay for the power infrastructure its 140 MW Ellisville, Mississippi site needs; the utility says large loads should cover their share.",
+      "company": "CoreWeave",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "No energization date, construction start or generation source disclosed.",
+      "segment": "neocloud",
+      "source": "Environment+Energy Leader",
+      "url": "https://www.environmentenergyleader.com/articles/45714-coreweave-ellisville-mississippi-grid-costs"
+    },
+    {
+      "claim": "Cantor expects about 560 MW connected at end-2026 versus 800-1,000 MW originally guided, with delays at Vineland and third-party colocation sites.",
+      "company": "Nebius",
+      "date": "2026-12-21",
+      "direction": "supports",
+      "numbers": "A shortfall of roughly 30-45% against guidance, driven by sites not being ready rather than by demand.",
+      "segment": "neocloud",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64384563/nebius-wins-778m-israeli-government-ai-computing-contract-report"
+    },
+    {
       "claim": "Says utilities confirmed 3.2 GW of its Texas projects as base load in Batch Zero (single source).",
       "company": "IREN",
       "date": "2026-12-18",
@@ -220,5 +240,5 @@
   "status": "strengthening",
   "summary": "Strengthening. ERCOT proposed moving its Batch Zero study results six months, to October 2027, with 180.1 GW qualified against a 91 GW record peak, so new Texas grid sites gain little certainty before late 2027. Sites already confirmed as base load gain scarcity value: IREN says 3.2 GW of its projects qualify. Earlier evidence still holds: a frontier lab took islanded gas at Midland, Hut 8 leased already energized capacity, and Nvidia warned that partners struggle to secure land and power. The counterview remains that US grid additions surge from about 2028. Status unchanged.",
   "title": "Power arriving after the chips",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

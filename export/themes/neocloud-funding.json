@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "The paused Monarch campus suffered a structural collapse in high winds earlier in December; financing awaits an unfinalized Nvidia backstop, and the IPO is now targeted for March 2027 (single source: Financial Times via Bisnow).",
+      "company": "Nscale",
+      "date": "2026-12-22",
+      "direction": "against",
+      "numbers": "About 40% of Nscale future revenue is tied to Monarch; Nscale has built under 1% of its target capacity per its own filings.",
+      "segment": "neocloud",
+      "source": "Bisnow (citing FT)",
+      "url": "https://bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+    },
+    {
+      "claim": "S&P cut Nvidia to AA- (negative outlook) on governance and export-probe concerns; one report says Nvidia guarantees up to $118B of partner data center obligations, $105B of it for SB Energy (single source on the guarantee figure).",
+      "company": "Nvidia",
+      "date": "2026-12-22",
+      "direction": "against",
+      "numbers": "The 2031 bond moved only about 6-8 bps, so the market sees no finance problem, but the backstop that neocloud lenders lean on now comes from a weaker-rated name.",
+      "segment": "financing",
+      "source": "24/7 Wall St. via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-just-cut-nvidia-credit-131316672.html"
+    },
+    {
+      "claim": "Cantor cut Nebius to Neutral (target $125 from $182) on capacity delays, expecting about 560 MW connected at end-2026 against original 800-1,000 MW guidance.",
+      "company": "Nebius",
+      "date": "2026-12-21",
+      "direction": "against",
+      "numbers": "Management still holds a $12-13B 2027 revenue target; Cantor sees a Q4 miss of 20% or more. Words and numbers diverge.",
+      "segment": "neocloud",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64384563/nebius-wins-778m-israeli-government-ai-computing-contract-report"
+    },
+    {
       "claim": "Five-year CDS fell 105 bps in a day after the investment-grade loan closed (single source).",
       "company": "CoreWeave",
       "date": "2026-12-17",
@@ -365,42 +395,12 @@
       "segment": "neocloud",
       "source": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/10/30/coreweave-sinks-11-nebius-tumbles-9-as-hyperscaler-spending-jitters-rattle-ai-cloud-stocks-cloudflare-plunges-12-snowflake-drops-9/"
-    },
-    {
-      "claim": "ASIC told a Senate hearing it is examining the collapse of the A$44B Firmus float, including what banks told buyers about demand. (single source)",
-      "company": "Firmus",
-      "date": "2026-10-29",
-      "direction": "supports",
-      "numbers": "Filings suggest billions in chip commitments in doubt; US$550M due this year on one site and share handovers if no listing by end-November.",
-      "segment": "neocloud",
-      "source": "ABC News (Australia)",
-      "url": "https://www.abc.net.au/news/2026-10-29/asx-markets-business-live-news-29-october-2026/107321622"
-    },
-    {
-      "claim": "Hood: 1Q capex incl. finance leases was $45.2bn because some third-party capacity deliveries were delayed; CY26 capex view cut to about $170bn from about $175bn, with spend moving to 2H. Demand still exceeds supply.",
-      "company": "Microsoft",
-      "date": "2026-10-28",
-      "direction": "against",
-      "numbers": "$45.2bn vs StreetAccount $50.7bn and Microsoft's own 'over $50bn'. After hours CoreWeave fell 5.8%, Nebius 6.3%, IREN 5.3%, Applied Digital 4.3%. Microsoft lost nothing (Azure +48%); the neoclouds carry the delivery slip.",
-      "segment": "financing",
-      "source": "Microsoft 1Q FY27 call; Yahoo Finance (Stocktwits)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-iren-apld-stocks-033548877.html"
-    },
-    {
-      "claim": "Galaxy says lenders are 'a lot more conservative' than developers; it will fund Helios Phase III with equity first, seek debt in 1H27, and need not tap credit markets until 1Q-2Q27.",
-      "company": "Galaxy Digital",
-      "date": "2026-10-27",
-      "direction": "supports",
-      "numbers": "Parent put a net $439mn into the Data Centers segment in 3Q26; Phase II notes cost 9.875%; segment notes interest $75.4mn exceeded segment adj. EBITDA $68.7mn.",
-      "segment": "developer",
-      "source": "Galaxy 3Q26 call; 3Q26 financial supplement (Ex.99.3)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000108/exhibit993-glxyhistorica.htm"
     }
   ],
   "order": 5,
   "question": "Can neoclouds keep raising money below what their assets earn?",
   "status": "weakening",
-  "summary": "Still weakening below the top tier, with some relief at the top. CoreWeave's five-year CDS fell 105 bps on 17 December and its shares rebounded after the investment-grade loan closed, but about 1,180 bps is still a distressed level for the parent. Small operators pay far more: Corvex borrowed at 15%. Nscale remains paused at Monarch, dropped its $1.65B Anyscale purchase, and has no IPO date, and Nvidia has cut its neocloud commitments to $32B. Labs are also starting to finance chips directly (Anthropic's $17B talks), which could bypass neoclouds. SpaceX remains the exception, backed by group credit. Folded 21 December: by late October lenders already wanted cash-flow proof and CoreWeave shares had fallen 54% in a year. Status unchanged.",
+  "summary": "Still weakening below the top tier. Nscale shows the full failure path: financing waits on an Nvidia backstop, construction is paused, a structural collapse hit the Monarch site, and the IPO has slipped to March 2027. Nebius was downgraded on delivery, with about 560 MW connected expected at year end against 800-1,000 MW guided, while it keeps its $12-13B 2027 target. S&P cut Nvidia to AA-, which does not change its finances but weakens the backstop smaller neoclouds rely on. At the top, CoreWeave closed investment-grade contract debt and is still announcing new sites, so the split between contracted leaders and everyone else keeps widening.",
   "title": "Neocloud funding access",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

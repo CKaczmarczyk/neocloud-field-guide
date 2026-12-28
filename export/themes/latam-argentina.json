@@ -1,6 +1,36 @@
 {
   "evidence": [
     {
+      "claim": "Environmental lawyers say a coalition will challenge the Super RIGI in court for lack of public consultation; the law sets no explicit water limits.",
+      "company": "Argentina (civil society)",
+      "date": "2026-12-23",
+      "direction": "against",
+      "numbers": "",
+      "segment": "policy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment"
+    },
+    {
+      "claim": "Diputados made the Super RIGI law, 134-96 per the article body (133-97 in its summary): 15% income tax, 0% export duties, 30-year tax, customs and FX stability, export dollars freed up to 100% from year three, international arbitration.",
+      "company": "Argentina (Congress)",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "Entry needs $1B total with $200M spent in two years and 20% local sourcing of tradable goods; large power users must file their own power plans. No project has yet applied.",
+      "segment": "policy",
+      "source": "elDiarioAR",
+      "url": "https://www.eldiarioar.com/politica/beneficios-30-anos-ley-super-rigi-inversiones-apuntan-centros-datos_1_13754809.html"
+    },
+    {
+      "claim": "Country risk ended 22 December at 793 bps, barely moved on a day emerging markets fell 1.5%; wholesale dollar flat at 1,628 pesos, CCL 1,758.",
+      "company": "Argentina (markets)",
+      "date": "2026-12-22",
+      "direction": "neutral",
+      "numbers": "Spread is flat on the week at about 793, still well above the 400-600 range of mid-2026.",
+      "segment": "financing",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/23/riesgo-pais-bajo-presion-la-argentina-resistio-un-dia-adverso-para-los-mercados-emergentes/"
+    },
+    {
       "claim": "Country risk fell to its lowest since late October after the US renewed a $20B swap and the IMF released $845M.",
       "company": "Argentina (sovereign)",
       "date": "2026-12-21",
@@ -267,7 +297,7 @@
   "order": 8,
   "question": "Is Argentina, or Latin America, becoming investable for AI compute?",
   "status": "mixed",
-  "summary": "Moved from weakening to mixed. Three things improved in a week: country risk fell to about 793 bps from 940 and a 977 peak, the Super RIGI passed the Senate 42-28 with a final vote expected 22 December, and Pampa and Firebird obtained a US EXIM letter of interest for up to $3.5B, the first named foreign lender interest in an Argentine AI campus. The numbers do not yet match the announcements: the letter is not a commitment, no customer is named, the first phase is 35 MW, sovereign market access is still shut, and Stargate Argentina remains a letter of intent. In Brazil, new US chip rules stalled a $1.2B loan for a ByteDance-linked site. The status would move to strengthening on an enacted law plus a signed tenant or a binding loan.",
+  "summary": "Still mixed, but the legal piece is now in place. The Super RIGI became law on 22 December, giving projects of $1B or more a 15% tax rate, 30-year FX and tax stability and fully free export dollars from year three, and it asks large power users to bring their own power, which fits gas-to-compute in Vaca Muerta. The numbers have not followed yet: country risk is flat near 793 bps, no data center project has applied or named a customer, Pampa and Firebird hold only a non-binding EXIM letter, and civil society groups plan a court challenge. It moves to strengthening when a project files for the regime or a lender commits.",
   "title": "Argentina and Latin America",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

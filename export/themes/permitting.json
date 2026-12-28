@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "A civil society coalition plans to challenge the Super RIGI in court over water, energy and consultation.",
+      "company": "Argentina (civil society)",
+      "date": "2026-12-23",
+      "direction": "supports",
+      "numbers": "",
+      "segment": "policy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment"
+    },
+    {
+      "claim": "SpaceX said it is working toward removing all temporary Southaven turbines by July 2027 in a post answering Arizona Attorney General Kris Mayes.",
+      "company": "SpaceX",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "Political pressure is now reaching a second state ahead of the Colossus 3 build.",
+      "segment": "energy",
+      "source": "TIKR via Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/spacex-promises-69-mississippi-turbines-165105206.html"
+    },
+    {
       "claim": "Louisiana regulators approved seven gas units for Meta's Hyperion campus, 4-1.",
       "company": "Entergy / Meta",
       "date": "2026-12-16",
@@ -239,5 +259,5 @@
   "status": "strengthening",
   "summary": "Opposition is still spreading, though regulators keep approving large plants tied to a named tenant. This week Shelby County, Tennessee advanced a moratorium on data centers in unincorporated areas 9-3, and three Democrats proposed a federal tax of 10 to 20 cents per kWh on AI data centers. Against that, Louisiana approved about 5,300 MW of gas for Meta, Texas permitted Kilby and Ohio approved Neo. The pattern is that projects with minimum bills, own power or local signatures pass, while speculative ones face restrictions. The November results still set the backdrop: voters backed limits in 38 of 39 local measures and new governors take office in January. Status unchanged.",
   "title": "Permitting and community backlash",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

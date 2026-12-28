@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "Anthropic can exit its $45B, 460 MW Monarch contract if Nscale delivers late; the paused site also suffered a structural collapse (single source: FT via Bisnow).",
+      "company": "Anthropic / Nscale",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "The risk here runs from the builder to the lab, not the lab to the builder: Anthropic holds the option.",
+      "segment": "neocloud",
+      "source": "Bisnow (citing FT)",
+      "url": "https://bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+    },
+    {
+      "claim": "Oracle says its data center buildout is fully funded, but repayment depends on OpenAI paying for contracted capacity (single source: WSJ summary).",
+      "company": "Oracle / OpenAI",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "S&P has put OpenAI at about half of Oracle backlog.",
+      "segment": "financing",
+      "source": "GoKawiil (summarizing WSJ)",
+      "url": "https://gokawiil.com/article/382276"
+    },
+    {
       "claim": "Anthropic agreed to cover part of the interest on its landlord's $5.25B bond.",
       "company": "TeraWulf / Anthropic",
       "date": "2026-12-16",
@@ -310,5 +330,5 @@
   "status": "strengthening",
   "summary": "Strengthening, and tilting further toward Anthropic. In one week Anthropic began paying part of a landlord's interest in Kentucky, leased 55 MW in Sydney, and was reported in talks for $17B of chip debt, while OpenAI was still trying to fill a round of up to $20B at a lower valuation than it first sought. The two labs' fortunes are diverging, so exposure to one is no longer the same risk as exposure to the other. Oracle still leans on OpenAI for about half its backlog by press estimates, and Nscale's Monarch campus is still waiting on finance for Anthropic's compute. Status unchanged.",
   "title": "Concentration on Anthropic and OpenAI",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

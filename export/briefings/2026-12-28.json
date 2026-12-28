@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "headline": "Argentina's Super RIGI is law",
+      "segment": "financing",
+      "source": "elDiarioAR; Al Jazeera",
+      "summary": "Diputados accepted the Senate's changes on 22 December, 134-96 with 5 abstentions per elDiarioAR's article (its summary says 133-97). Projects of $1B or more in AI data centers and other new industries get a 15% income tax rate, 0% export duties, 30 years of tax, customs and FX stability, export dollars freed up to 100% from year three, and international arbitration; they must invest at least $200M in the first two years, buy 20% of tradable goods locally, and file plans for their own power supply. Civil society groups say they will challenge it in court.",
+      "url": "https://www.eldiarioar.com/politica/beneficios-30-anos-ley-super-rigi-inversiones-apuntan-centros-datos_1_13754809.html"
+    },
+    {
+      "headline": "Nscale's paused Anthropic campus suffered a structural collapse",
+      "segment": "neocloud",
+      "source": "Bisnow (citing Financial Times)",
+      "summary": "Steel beams fell onto a crane and vehicles in high winds at the Monarch campus in West Virginia earlier in December, days before Nscale paused work for lack of project financing; the site carries a $45B, 460 MW Anthropic contract that Anthropic can exit if delivery slips, and about 40% of Nscale's future revenue. Rests on the Financial Times, relayed by Bisnow; the financing delay is tied to an unfinalized Nvidia credit backstop, and the IPO has moved to March 2027.",
+      "url": "https://bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+    },
+    {
+      "headline": "Nebius wins a $778M Israeli government contract as Cantor downgrades it on capacity",
+      "segment": "neocloud",
+      "source": "Benzinga",
+      "summary": "Israel signed a six-year, NIS 2.59B (about $778M) deal for Nvidia compute starting November 2027. Cantor cut Nebius to Neutral (target $125 from $182), expecting about 560 MW connected at end-2026 versus the original 800-1,000 MW, a Q4 revenue miss of 20% or more, and risk to the $12-13B 2027 revenue target, citing delays at Vineland and third-party colocation sites.",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64384563/nebius-wins-778m-israeli-government-ai-computing-contract-report"
+    },
+    {
+      "headline": "CoreWeave plans a 140 MW, $6.1B Mississippi site and will pay for its own grid upgrades",
+      "segment": "neocloud",
+      "source": "Environment+Energy Leader",
+      "summary": "Announced 21-22 December for Ellisville, with spending in phases tied to milestones; that is at least $43.6M per MW including equipment. CoreWeave says it will pay for the power infrastructure, and Mississippi Power says large loads should cover their share; construction start and energization dates were not given.",
+      "url": "https://www.environmentenergyleader.com/articles/45714-coreweave-ellisville-mississippi-grid-costs"
+    },
+    {
+      "headline": "S&P cuts Nvidia to AA- with a negative outlook",
+      "segment": "financing",
+      "source": "24/7 Wall St. via Yahoo Finance",
+      "summary": "The 22 December cut cites executive oversight and risk-management failures and export-control probes, not finances; the 2031 bond yield rose only about 6-8 bps to about 5.7%. One report says Nvidia had guaranteed up to $118B of partners' data center obligations at end-October, about $105B of it for SB Energy's OpenAI site in Ohio, with nothing paid out; that figure rests on a single source.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-just-cut-nvidia-credit-131316672.html"
+    },
+    {
+      "headline": "Oracle says its buildout is fully funded, but repayment rides on OpenAI",
+      "segment": "financing",
+      "source": "GoKawiil (summarizing WSJ)",
+      "summary": "Oracle says data center construction is funded, but the return depends on OpenAI paying for the capacity it contracted; S&P has estimated OpenAI at about half of Oracle's backlog. Seen only in a summary of the Wall Street Journal's 22 December report, so treat it as single source.",
+      "url": "https://gokawiil.com/article/382276"
+    },
+    {
+      "headline": "SpaceX restates that all 69 temporary Southaven turbines go by July 2027",
+      "segment": "energy",
+      "source": "TIKR via Yahoo Finance",
+      "summary": "In a 22 December post, SpaceX said it is working to remove the temporary turbines as it builds its permitted 1.2 GW plant of 41 turbines, which has been delayed by turbine supply; Solaris runs permitted turbines there through a joint venture. SpaceX says temporary units bring capacity online 12-18 months faster, but its Arizona campus will use no temporary turbines or on-site plant.",
+      "url": "https://finance.yahoo.com/energy/articles/spacex-promises-69-mississippi-turbines-165105206.html"
+    },
+    {
+      "headline": "Argentina's country risk holds near 793 as the peso stays calm",
+      "segment": "financing",
+      "source": "Infobae",
+      "summary": "The spread ended 22 December at 793 bps, little changed while emerging markets fell 1.5%; the wholesale dollar was flat at 1,628 pesos with CCL at 1,758 (a gap of about 8%) and the central bank buying.",
+      "url": "https://www.infobae.com/economia/2026/12/23/riesgo-pais-bajo-presion-la-argentina-resistio-un-dia-adverso-para-los-mercados-emergentes/"
+    }
+  ],
+  "kona": "Super RIGI is now law, so its terms can go in a term sheet: 15% income tax, 30-year tax and FX stability, and export dollars fully free from year three, but only for projects of at least $1B, with $200M spent in the first two years and 20% local sourcing of tradable goods. It also asks large power users to show how they will meet their own power needs, which favors Kona's behind-the-meter gas model over grid-tied rivals, though a 20-50 MW first phase still likely needs the ordinary RIGI or a path to $1B. On the debt side, Nscale's stalled and damaged Anthropic campus and S&P's cut to Nvidia both tell lenders to price delivery risk and to lean less on Nvidia backstops, so Kona should lead any raise with proof of power and construction progress plus a named offtaker; Nebius's $778M Israeli government contract is a reminder that sovereign compute buyers are a real offtake channel.",
+  "stale": "Kona tab and Financing tab, Argentina pipeline row: Super RIGI is still described as pending; it became law on 22 December (add the $200M two-year minimum spend, 20% local sourcing and own-power plan requirement). Financing tab, Nvidia backstop text: add S&P's AA- negative-outlook rating and the reported $118B of partner guarantees. Players tab, Nscale: add the Monarch structural collapse and IPO target of March 2027. Players tab, Nebius: connected power guidance of 800-1,000 MW at end-2026 is now expected near 560 MW (Cantor). Players tab, CoreWeave: add the 140 MW Ellisville site. Players tab, SpaceX: Southaven temporary turbine count is 69, with removal by July 2027.",
+  "title": "Super RIGI becomes law as the neocloud delivery risk shows up in credit"
+}

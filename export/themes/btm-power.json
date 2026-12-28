@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "SpaceX restated that all 69 temporary Southaven turbines go by July 2027 as it builds a permitted 1.2 GW, 41-turbine plant; it says temporary units bring capacity online 12-18 months faster, but its Arizona campus will use no temporary turbines or on-site plant.",
+      "company": "SpaceX",
+      "date": "2026-12-22",
+      "direction": "neutral",
+      "numbers": "The permanent plant is delayed by turbine supply, about seven months remain to the deadline.",
+      "segment": "energy",
+      "source": "TIKR via Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/spacex-promises-69-mississippi-turbines-165105206.html"
+    },
+    {
+      "claim": "The Super RIGI asks projects with especially high power use to file plans to meet their own power needs.",
+      "company": "Argentina (Super RIGI)",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "Builds on Resolution 264/2026, which already requires new loads of about 80 MW to contract new generation.",
+      "segment": "policy",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment"
+    },
+    {
       "claim": "Ohio's siting board approved the 500 MW Neo gas plant, behind the meter and off grid, 6-1.",
       "company": "Will-Power OH / Meta",
       "date": "2026-12-17",
@@ -376,5 +396,5 @@
   "status": "strengthening",
   "summary": "Still strengthening, and permits are now following contracts. Ohio cleared the 500 MW off-grid Neo plant for a data center identified as Meta's, and Texas granted air permits for Chevron's 2.67 GW Kilby plant under a 20-year Microsoft agreement. Neo's mix of 27 small and mid-size turbines, four engines and a 260 MW battery is a useful reference for an islanded design. Delivery still lags: Kilby has no final investment decision and targets 2028, Argo's first power is late 2028, and SpaceX's 4.3 GW Bloom order rests on a permit filing, not a confirmed contract. Earlier implied costs ran about $3,000-4,700 per kW. Status unchanged.",
   "title": "Behind-the-meter and gas-to-compute",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

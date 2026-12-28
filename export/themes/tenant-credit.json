@@ -1,6 +1,26 @@
 {
   "evidence": [
     {
+      "claim": "S&P cut Nvidia to AA- with a negative outlook; Nvidia reportedly guarantees up to $118B of partner obligations (single source on that figure).",
+      "company": "Nvidia",
+      "date": "2026-12-22",
+      "direction": "supports",
+      "numbers": "Bond spread barely moved, but backstop-dependent deals such as Nscale Monarch now rest on a guarantor under review.",
+      "segment": "financing",
+      "source": "24/7 Wall St. via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-just-cut-nvidia-credit-131316672.html"
+    },
+    {
+      "claim": "Israel signed a six-year, NIS 2.59B (about $778M) sovereign compute contract with Nebius starting November 2027.",
+      "company": "Nebius",
+      "date": "2026-12-21",
+      "direction": "neutral",
+      "numbers": "Sovereign buyers are a new class of creditworthy offtaker beyond the labs and hyperscalers.",
+      "segment": "neocloud",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64384563/nebius-wins-778m-israeli-government-ai-computing-contract-report"
+    },
+    {
       "claim": "Closed a $38.25M three-year GPU loan with GPU Finance (USD.AI), secured by servers and a customer contract.",
       "company": "Corvex",
       "date": "2026-12-17",
@@ -378,26 +398,6 @@
       "segment": "energy",
       "source": "Bloom 3Q26 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
-    },
-    {
-      "claim": "Meta backs two off-balance-sheet JV campuses (Louisiana/Hyperion, Texas/El Paso) with 4-year initial leases plus residual value guarantees. Partners and their lenders fund 80%, and the leases and guarantees of an AA- tenant carry the debt.",
-      "company": "Meta Platforms",
-      "date": "2026-10-22",
-      "direction": "supports",
-      "numbers": "Max RVG $41.49bn at 30 Sep 2026 vs $28.09bn at YE25; total max exposure $68.40bn; development cost ~$27bn and ~$14bn.",
-      "segment": "financing",
-      "source": "Meta 3Q26 10-Q, Note 5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
-    },
-    {
-      "claim": "A mature, listed cloud provider signed a 10-year, 20 MW colocation lease from Q2 2027 for more than $400M over the initial term.",
-      "company": "Duos Technologies",
-      "date": "2026-10-21",
-      "direction": "neutral",
-      "numbers": "About $2M per MW per year on the lower figure; the article headline says $700M and does not explain the gap. Small sites can sign listed-tenant paper.",
-      "segment": "developer",
-      "source": "Data Center Dynamics",
-      "url": "https://www.datacenterdynamics.com/en/news/duos-secures-cloud-provider-as-customer-for-20mw-of-data-center-capacity/"
     }
   ],
   "order": 1,
@@ -405,5 +405,5 @@
   "status": "strengthening",
   "summary": "Strengthening, and the tenant is now paying for its own credit. TeraWulf's $5.25B bond for Anthropic's Kentucky campus yielded 10.9% even with a Google lease backstop, so Anthropic took on 1.6875 points of the coupon to bring the landlord to 8.5625%. At the other end, Corvex paid 15% on a small GPU loan against an unnamed customer, twice the 7.4% on CoreWeave's Meta-backed loan. The qualifier from last week holds: construction-stage debt costs more than operating debt behind the same class of tenant (Applied Digital about 9.6% with a Meta guarantee), so support has to cover the build period, not just the lease. Folded 21 December: in October Anthropic was reported offering over 10% on $9B of lease-backed debt, and Meta moved to net debt. Status unchanged.",
   "title": "Tenant credit sets the cost of capital",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }
